@@ -1,4 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import "./legacy-pages.css";
+import "./agency-motion.css";
+import "./reference-blend.css";
 import "./globals.css";
 import { Header } from "@/app/components/Header";
 import { Footer } from "@/app/sections/Footer";
