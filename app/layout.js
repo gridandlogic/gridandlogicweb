@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const title = `${site.name} — 3D websites, configurators & ecommerce`;
+const title = `${site.name} | Website Development & Social Media Agency`;
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -27,12 +27,13 @@ export const metadata = {
   },
   description: site.shortDescription,
   keywords: [
-    "3D websites",
-    "product configurator",
-    "WebGL",
-    "ecommerce development",
-    "Next.js studio",
     "Grid & Logic",
+    "Grid and Logic",
+    "website development agency",
+    "social media agency",
+    "digital marketing agency",
+    "catalog design",
+    "product configurator",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -48,8 +49,9 @@ export const metadata = {
     description: site.shortDescription,
   },
   icons: {
-    icon: [{ url: site.logo, type: "image/svg+xml" }],
-    shortcut: [{ url: site.logo, type: "image/svg+xml" }],
+    icon: [{ url: "/favicon-rounded.svg?v=3", type: "image/svg+xml", sizes: "any" }],
+    shortcut: [{ url: "/favicon-rounded.svg?v=3", type: "image/svg+xml" }],
+    apple: [{ url: "/Grid%20%26%20Logic%20(LOGO).png", type: "image/png" }],
   },
 };
 
@@ -67,7 +69,7 @@ export default function RootLayout({ children }) {
       data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
-      <body className="min-h-dvh antialiased">
+      <body className="min-h-dvh antialiased" suppressHydrationWarning>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-accent focus:px-5 focus:py-2.5 focus:text-sm focus:font-medium focus:text-canvas"

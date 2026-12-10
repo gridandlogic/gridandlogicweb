@@ -62,14 +62,14 @@ export function Header() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-colors duration-300",
+        "fixed inset-x-3 top-3 z-50 overflow-visible rounded-full border border-white/10 transition-colors duration-300 sm:inset-x-5",
         scrolled || menuOpen
-          ? "border-b border-line bg-canvas/85 backdrop-blur-xl"
-          : "border-b border-transparent"
+          ? "bg-canvas/95 shadow-xl backdrop-blur-xl"
+          : "bg-[#070c0e]/95 backdrop-blur-xl"
       )}
     >
       <Container>
-        <div className="flex h-18 items-center justify-between gap-6">
+        <div className="flex h-16 items-center justify-between gap-6">
           <a href="#home" className="rounded-sm" aria-label={`${site.name} — home`}>
             <Logo />
           </a>
@@ -84,7 +84,7 @@ export function Header() {
                       href={item.href}
                       aria-current={isActive ? "true" : undefined}
                       className={cn(
-                        "relative rounded-full px-4 py-2 text-sm transition-colors duration-200",
+                        "relative rounded-full px-3 py-2 font-mono text-[0.68rem] uppercase tracking-[0.11em] transition-colors duration-200",
                         isActive ? "text-ink" : "text-ink-dim hover:text-ink"
                       )}
                     >
@@ -104,9 +104,7 @@ export function Header() {
           </nav>
 
           <div className="hidden lg:block">
-            <Button href="#contact" size="sm" variant="outline">
-              Book a call
-            </Button>
+            <a href="#contact" className="inline-flex min-h-10 items-center gap-8 rounded-full bg-[#f1f2ea] px-5 text-xs font-semibold text-[#091215] hover:bg-[#c5fff0]">Let’s talk <span aria-hidden="true">↗</span></a>
           </div>
 
           <button
@@ -144,7 +142,7 @@ export function Header() {
       {menuOpen ? (
         <div
           id="mobile-nav"
-          className="border-t border-line bg-canvas lg:hidden"
+          className="absolute left-0 right-0 top-[calc(100%+0.6rem)] overflow-hidden rounded-2xl border border-line bg-canvas shadow-2xl lg:hidden"
         >
           <Container>
             <nav aria-label="Mobile" className="flex flex-col py-4">

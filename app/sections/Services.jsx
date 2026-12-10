@@ -8,24 +8,24 @@ import { site } from "@/app/data/site";
 
 const services = [
   {
-    title: "3D Configurator",
-    description: "Real-time product customization that increases conversion and reduces returns.",
-    link: "#contact",
+    title: "Website Development",
+    description: "Business websites and online stores designed to explain an offer clearly and help customers take action.",
+    link: "#website-clients",
   },
   {
-    title: "AR Previews",
-    description: "Augmented reality experiences that let customers see products in their space.",
-    link: "#contact",
+    title: "Catalog Design",
+    description: "Product and service catalogs that make a brand’s range easy to browse and understand.",
+    link: "#catalog-clients",
   },
   {
-    title: "AI Integration",
-    description: "Smart recommendations and automated workflows powered by artificial intelligence.",
-    link: "#contact",
+    title: "Social Media Management",
+    description: "Content planning, creative production and channel management for a consistent brand presence.",
+    link: "#social-clients",
   },
   {
-    title: "Web & Ecommerce",
-    description: "High-performance websites and stores built to convert visitors into customers.",
-    link: "#contact",
+    title: "3D Product Experiences",
+    description: "Interactive configurators and product experiences that make choices easier to explore.",
+    link: "#samples",
   },
 ];
 
@@ -36,8 +36,8 @@ export function Services() {
         <SectionHeading
           index="01"
           eyebrow="Services & Expertise"
-          title="Systems built to perform"
-          lead="Every service is engineered around a single business result, so your investment turns into measurable growth."
+          title="Digital work that moves brands forward"
+          lead="From a new website to ongoing social content, each service connects design with a clear business purpose."
         />
 
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">

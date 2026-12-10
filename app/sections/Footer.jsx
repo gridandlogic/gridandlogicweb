@@ -26,7 +26,7 @@ export function Footer() {
               <Logo />
             </a>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-ink-dim">
-              Grid & Logic designs and builds intelligent digital products for growth-stage brands.
+              Websites, catalogs and social media for brands in Pakistan and internationally.
             </p>
 
             <ul className="mt-7 flex items-center gap-2.5">

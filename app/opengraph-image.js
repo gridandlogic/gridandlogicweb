@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Grid & Logic — 3D websites, configurators & ecommerce";
+export const alt = "Grid & Logic — website development, catalogs and social media";
 
 export default function OpengraphImage() {
   return new ImageResponse(
@@ -61,7 +61,7 @@ export default function OpengraphImage() {
             </span>
           </div>
           <div style={{ fontSize: "30px", color: "#9aa6b8", maxWidth: "820px" }}>
-            3D websites · Product configurators · Ecommerce
+            Websites · Catalogs · Social media · Configurators
           </div>
         </div>
 

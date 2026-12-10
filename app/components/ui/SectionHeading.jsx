@@ -29,10 +29,7 @@ export function SectionHeading({
       <Reveal className={cn(centered && "flex flex-col items-center")}>
         {eyebrow ? <Eyebrow index={index}>{eyebrow}</Eyebrow> : null}
         <h2
-          className={cn(
-            "mt-5 max-w-xl text-h2 text-gradient-ink",
-            centered && "mx-auto text-balance"
-          )}
+          className={`mt-5 max-w-xl text-h2 text-gradient-ink${centered ? " mx-auto text-balance" : ""}`}
         >
           {title}
         </h2>

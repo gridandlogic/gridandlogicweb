@@ -8,22 +8,21 @@ const CALL_SUBJECT = encodeURIComponent("Project enquiry — Grid & Logic");
 export const site = {
   name: "Grid & Logic",
   shortDescription:
-    "A digital product studio building 3D websites, product configurators, and ecommerce stores for growing brands.",
+    "Grid & Logic is a website development and digital marketing agency creating websites, catalogs, social media content, and digital experiences for brands in Pakistan and internationally.",
   email: "info@gridandlogic.com",
   emailHref: `mailto:info@gridandlogic.com?subject=${CALL_SUBJECT}`,
   phone: "0337 499 2211",
   phoneHref: "tel:+923374992211",
   whatsapp: "0337 499 2211",
   whatsappHref: "https://wa.me/923374992211",
-  logo: "/Grid%20%26%20Logic%20(LOGO).svg",
+  logo: "/brand-mark.svg",
 };
 
 export const nav = [
   { label: "Services", href: "#services" },
-  { label: "Work", href: "#work" },
-  { label: "Process", href: "#process" },
-  { label: "Studio", href: "#studio" },
-  { label: "Contact", href: "#contact" },
+  { label: "Our work", href: "#website-clients" },
+  { label: "Samples", href: "#samples" },
+  { label: "The studio", href: "#studio" },
 ];
 
 export const heroStats = [
@@ -138,15 +137,6 @@ export const processSteps = [
       "We build, test, and launch it, then measure how it performs and iterate on what we learn.",
   },
 ];
-
-export const testimonial = {
-  quote: "Creative, reliable, and always one step ahead.",
-  body:
-    "Working with Grid & Logic transformed our online presence. They built our website, grew our social channels, and delivered design we're genuinely proud of.",
-  name: "Ammar",
-  role: "CEO, Pixel Nest",
-  avatar: "/images/ammar.png",
-};
 
 export const posts = [
   {

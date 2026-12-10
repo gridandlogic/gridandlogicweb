@@ -17,13 +17,13 @@ export function Contact() {
         <Reveal>
           <Eyebrow index="06">Contact</Eyebrow>
           <h2 className="mt-5 max-w-lg text-h2 text-gradient-ink">
-            Let's build something intelligent together
+            Let&apos;s build something useful together
           </h2>
         </Reveal>
 
         <Reveal delay={0.1}>
           <p className="mt-6 max-w-md text-lead text-ink-dim">
-            Grid & Logic designs and builds intelligent digital products for growth-stage brands. We partner with founders and teams to turn ambitious ideas into polished, production-ready products.
+            We develop websites, design catalogs, manage social media and build interactive digital experiences. Request a call and tell us what your brand needs next.
           </p>
         </Reveal>
 
@@ -39,7 +39,7 @@ export function Contact() {
               <div>
                 <h3 className="text-h3 text-ink mb-4">Get in touch</h3>
                 <p className="text-sm text-ink-dim mb-6">
-                  Fill in the form and we will get back to you. You can also reach us directly.
+                  Tell us what you want to discuss and when you are usually available. We will email you to agree a call time. You can also contact us directly.
                 </p>
 
                 <dl className="flex flex-col divide-y divide-line border-y border-line">

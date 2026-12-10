@@ -1,0 +1,53 @@
+# Grid & Logic
+
+> Grid & Logic (also written Grid and Logic) is a website development and digital marketing agency. We create websites and catalogs, manage social media, and build 3D product experiences. Tagline: "We design the grid. We build the logic." Remote-first, with client work in Pakistan and internationally.
+
+## What Grid & Logic does
+
+- 3D configurators: real-time product configurators for choosing materials and buying with confidence. WebGL and Three.js, variant and pricing logic, mobile-first performance.
+- Web and ecommerce: marketing sites and online stores built to convert visitors into customers. Storefront build, checkout optimisation, analytics and tracking.
+- Brand and content: visual identity, brand systems, social content, motion design and launch campaigns.
+- Website development: business websites, marketing sites and ecommerce experiences.
+- Catalog design: digital product and service catalogs.
+- Social media management and digital marketing: content planning, creative production and channel management.
+
+## Client work
+
+- Zaka Engineering Containers & Prefab: completed website and catalog, plus ongoing social media management. Website: https://zakaengineeringcontainers.com/ ; catalogs: https://zakaengineeringcontainers.com/downloads ; Instagram: https://www.instagram.com/zakengineeringcontainersprefab/ ; Facebook: https://www.facebook.com/share/1NKJbN8jz3/
+- EV Tech: website work in progress; social media management recently started. Instagram: https://www.instagram.com/evtechologies/ ; Facebook: https://www.facebook.com/evtechologies ; YouTube: https://www.youtube.com/@evtechologies ; TikTok: https://www.tiktok.com/@evtechologies
+- Custom Rigs UAE: international client work. Facebook: https://www.facebook.com/customrigsuae ; Instagram: https://www.instagram.com/customrigsuae
+
+## Key facts
+
+- 16+ years of combined experience across the team.
+- 3 real-time configurators in production.
+- Senior-led: the people on the discovery call are the people who design and build the project.
+- Clients get a live staging link from week one.
+- Clients own the code: clean, documented code in their repository, on their hosting, with no lock-in.
+- Projects start with a free discovery call and a written plan (scope and dated timeline) before design begins.
+
+## Selected work (2026)
+
+- Sofa Configurator: product configurator with real-time material and colour switching.
+- Pixel Nest Agency: agency website with motion-led storytelling.
+- Clothing Store: ecommerce catalogue, cart and checkout for an apparel brand.
+- Multi-brand Storefront: product discovery and checkout built to scale.
+
+## Process
+
+1. Discover: understand the business, customers and numbers.
+2. Define: agree on solution, scope and a dated plan before design.
+3. Design: design interface and interactions, working in the browser early.
+4. Develop: build, test, launch, then measure and iterate.
+
+## Contact
+
+- Website: https://gridandlogic.com/
+- Email: info@gridandlogic.com
+- Phone and WhatsApp: +92 337 4992211
+- Social: Instagram, Facebook and Threads at @gridandlogic
+
+## Pages
+
+- [Home](https://gridandlogic.com/): services, client work by category, process, studio, FAQ and contact form.
+- [Privacy](https://gridandlogic.com/privacy): how contact form information is used.

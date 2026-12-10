@@ -7,9 +7,9 @@ import { cn } from "@/app/lib/utils";
  * recolouring — it is rendered as-is next to the wordmark. When the wordmark is
  * shown the mark is decorative; when it is hidden the mark carries the alt text.
  */
-export function Logo({ className, showWordmark = true, size = 30 }) {
+export function Logo({ className, showWordmark = true, size = 38 }) {
   return (
-    <span className={cn("flex items-center gap-2.5", className)}>
+    <span className={cn("flex items-center gap-3", className)}>
       <Image
         src={site.logo}
         alt={showWordmark ? "" : site.name}
@@ -19,8 +19,8 @@ export function Logo({ className, showWordmark = true, size = 30 }) {
         className="shrink-0"
       />
       {showWordmark ? (
-        <span className="text-[1.02rem] font-semibold tracking-tight text-ink">
-          Grid <span className="text-ink-faint">&amp;</span> Logic
+        <span className="text-[1.02rem] font-semibold tracking-tight text-white">
+          Grid <span className="text-white">&amp;</span> Logic
         </span>
       ) : null}
     </span>

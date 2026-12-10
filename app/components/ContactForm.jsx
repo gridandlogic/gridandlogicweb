@@ -21,6 +21,7 @@ export function ContactForm() {
 
   async function onSubmit(event) {
     event.preventDefault();
+    const company = event.currentTarget.elements.namedItem("company")?.value || "";
     setStatus("sending");
     setError(null);
 
@@ -28,7 +29,7 @@ export function ContactForm() {
       const response = await fetch("/api/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
+        body: JSON.stringify({ ...values, company }),
       });
       const payload = await response.json().catch(() => ({}));
 
@@ -49,7 +50,7 @@ export function ContactForm() {
   const sending = status === "sending";
 
   return (
-    <form onSubmit={onSubmit} className="flex flex-col gap-5" noValidate>
+    <form onSubmit={onSubmit} action="/api/send" method="post" className="flex flex-col gap-5">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label className={LABEL} htmlFor="contact-name">
@@ -91,7 +92,7 @@ export function ContactForm() {
 
       <div>
         <label className={LABEL} htmlFor="contact-message">
-          Project
+          What would you like to discuss?
         </label>
         <textarea
           id="contact-message"
@@ -100,31 +101,37 @@ export function ContactForm() {
           className={`mt-2 resize-y ${FIELD}`}
           value={values.message}
           onChange={update("message")}
-          placeholder="What are you building, and what does done look like?"
+          placeholder="Tell us briefly about your project or what help you need."
+          minLength={10}
           maxLength={5000}
           required
           disabled={sending}
         />
       </div>
 
+      <div className="absolute -left-[9999px]" aria-hidden="true">
+        <label htmlFor="contact-company">Company</label>
+        <input id="contact-company" name="company" type="text" tabIndex={-1} autoComplete="off" />
+      </div>
+
       <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
         <Button type="submit" size="lg" disabled={sending}>
-          {sending ? "Sending…" : "Send enquiry"}
+          {sending ? "Sending…" : "Request a call"}
         </Button>
 
         {/* Announced to screen readers without stealing focus. */}
         <p aria-live="polite" className="text-sm">
           {status === "sent" ? (
             <span className="text-accent">
-              Thanks — we will reply within one working day.
+              Your request was sent. We&apos;ll reply by email about the next step.
             </span>
           ) : null}
-          {status === "error" ? <span className="text-red-400">{error}</span> : null}
+          {status === "error" ? <span className="text-red-400" role="alert">{error} <a href={site.emailHref} className="underline">Email us directly</a>.</span> : null}
         </p>
       </div>
 
       <p className="text-xs text-ink-faint">
-        Prefer email?{" "}
+        We&apos;ll reply to your request by email. Prefer to write directly?{" "}
         <a href={site.emailHref} className="text-ink-dim underline hover:text-accent">
           {site.email}
         </a>
