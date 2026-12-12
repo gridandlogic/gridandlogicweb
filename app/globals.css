@@ -11,7 +11,7 @@
   --color-panel: #10151f;
   --color-line: #1a2130;
   --color-line-bright: #2b3547;
-  --color-ink: #eef2f7;
+  --color-ink: #e9f2f3;
   --color-ink-dim: #9aa6b8;
   --color-ink-faint: #5f6b7d;
   --color-accent: #00e6e6;
@@ -74,6 +74,10 @@ body {
   height: 100%;
 }
 
+.hero-brand-surface {
+  background: radial-gradient(circle at 75% 48%, rgb(0 230 230 / 16%), transparent 55%), #05070b;
+}
+
 .hero-cube,
 .hero-cube canvas {
   display: block;
@@ -105,7 +109,7 @@ body {
 
 .hero-cube__fallback span {
   border-radius: 12%;
-  background: #13dfe2;
+  background: #00e6e6;
 }
 
 .hero-cube[data-webgl="ready"] .hero-cube__fallback {
@@ -119,7 +123,7 @@ body {
   display: grid;
   place-items: center;
   padding: 1rem;
-  color: #b9e8de;
+  color: #e9f2f3;
   text-align: center;
 }
 
@@ -133,8 +137,8 @@ body {
   z-index: 100;
   display: grid;
   place-items: center;
-  background: #05090c;
-  color: #f1f2ea;
+  background: #05070b;
+  color: #e9f2f3;
   animation: intro-exit 0.7s cubic-bezier(.77,0,.18,1) 1.55s forwards;
 }
 

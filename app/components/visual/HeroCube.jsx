@@ -15,15 +15,6 @@ const MOVES = [
   { axis: "z", layer: -1, direction: 1 },
 ];
 
-const FACE_COLORS = {
-  front: "#13dfe2",
-  back: "#ef7778",
-  right: "#f2a956",
-  left: "#75d78f",
-  top: "#f5f7ee",
-  bottom: "#efd364",
-};
-
 function createCube() {
   const group = new THREE.Group();
   const pieces = [];
@@ -35,15 +26,15 @@ function createCube() {
     roughness: 0.34,
     clearcoat: 0.45,
   });
-  const stickerMaterials = Object.fromEntries(
-    Object.entries(FACE_COLORS).map(([face, color]) => [
-      face,
-      new THREE.MeshPhysicalMaterial({ color, metalness: 0.16, roughness: 0.27, clearcoat: 0.72 }),
-    ]),
-  );
+  const stickerMaterial = new THREE.MeshPhysicalMaterial({
+    color: "#00e6e6",
+    metalness: 0.06,
+    roughness: 0.32,
+    clearcoat: 0.72,
+  });
 
-  const addSticker = (piece, face, axis, sign) => {
-    const sticker = new THREE.Mesh(stickerGeometry, stickerMaterials[face]);
+  const addSticker = (piece, axis, sign) => {
+    const sticker = new THREE.Mesh(stickerGeometry, stickerMaterial);
     sticker.position[axis] = sign * 0.482;
     if (axis === "x") sticker.rotation.y = Math.PI / 2;
     if (axis === "y") sticker.rotation.x = Math.PI / 2;
@@ -58,12 +49,12 @@ function createCube() {
         piece.position.set(x * SPACING, y * SPACING, z * SPACING);
         piece.userData.grid = { x, y, z };
         piece.add(new THREE.Mesh(bodyGeometry, bodyMaterial));
-        if (z === 1) addSticker(piece, "front", "z", 1);
-        if (z === -1) addSticker(piece, "back", "z", -1);
-        if (x === 1) addSticker(piece, "right", "x", 1);
-        if (x === -1) addSticker(piece, "left", "x", -1);
-        if (y === 1) addSticker(piece, "top", "y", 1);
-        if (y === -1) addSticker(piece, "bottom", "y", -1);
+        if (z === 1) addSticker(piece, "z", 1);
+        if (z === -1) addSticker(piece, "z", -1);
+        if (x === 1) addSticker(piece, "x", 1);
+        if (x === -1) addSticker(piece, "x", -1);
+        if (y === 1) addSticker(piece, "y", 1);
+        if (y === -1) addSticker(piece, "y", -1);
         group.add(piece);
         pieces.push(piece);
       }
@@ -77,7 +68,7 @@ function createCube() {
       bodyGeometry.dispose();
       stickerGeometry.dispose();
       bodyMaterial.dispose();
-      Object.values(stickerMaterials).forEach((material) => material.dispose());
+      stickerMaterial.dispose();
     },
   };
 }
@@ -100,18 +91,18 @@ export default function HeroCube() {
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.5;
+    renderer.toneMappingExposure = 1.18;
     node.appendChild(renderer.domElement);
     node.dataset.webgl = "ready";
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 50);
     camera.position.set(0, 0, 8.1);
-    scene.add(new THREE.HemisphereLight(0xe8fffb, 0x132735, 2.2));
-    const key = new THREE.DirectionalLight(0xffffff, 4.1);
+    scene.add(new THREE.HemisphereLight(0xe9f2f3, 0x05070b, 1.6));
+    const key = new THREE.DirectionalLight(0xe9f2f3, 2.6);
     key.position.set(-3, 5, 6);
     scene.add(key);
-    const rim = new THREE.DirectionalLight(0x39f3e6, 2.8);
+    const rim = new THREE.DirectionalLight(0x00e6e6, 1.8);
     rim.position.set(4, -1, -4);
     scene.add(rim);
 
@@ -226,7 +217,7 @@ export default function HeroCube() {
   }, []);
 
   return (
-    <div ref={holder} className="hero-cube" role="img" aria-label="Animated 3D Rubik's cube with turning faces">
+    <div ref={holder} className="hero-cube" role="img" aria-label="Animated cyan 3D Rubik's cube with turning faces">
       <div className="hero-cube__fallback" aria-hidden="true">
         {Array.from({ length: 9 }, (_, index) => <span key={index} />)}
       </div>

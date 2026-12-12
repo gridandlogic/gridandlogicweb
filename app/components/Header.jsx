@@ -104,7 +104,7 @@ export function Header() {
           </nav>
 
           <div className="hidden lg:block">
-            <a href="#contact" className="inline-flex min-h-10 items-center gap-8 rounded-full bg-[#f1f2ea] px-5 text-xs font-semibold text-[#091215] hover:bg-[#c5fff0]">Let’s talk <span aria-hidden="true">↗</span></a>
+            <a href="#contact" className="inline-flex min-h-10 items-center gap-8 rounded-full bg-ink px-5 text-xs font-semibold text-canvas hover:bg-accent">Let’s talk <span aria-hidden="true">↗</span></a>
           </div>
 
           <button

@@ -2,12 +2,12 @@
   display: none !important;
 }
 :root {
-  --bg: #080a0b;
+  --bg: #05070b;
   --panel: #101314;
-  --ink: #f0f2ef;
+  --ink: #e9f2f3;
   --muted: #969c9d;
   --line: #262c2c;
-  --cyan: #42f5e1;
+  --cyan: #00e6e6;
   --font: "DM Sans", sans-serif;
   --display: "Space Grotesk", sans-serif;
 }
@@ -159,7 +159,7 @@ summary:focus-visible {
   height: 6px;
   border-radius: 50%;
   background: var(--cyan);
-  box-shadow: 0 0 12px #42f5e170;
+  box-shadow: 0 0 12px #00e6e670;
   display: inline-block;
 }
 .hero {
@@ -307,7 +307,7 @@ summary:focus-visible {
   height: 195px;
   object-fit: contain;
   mix-blend-mode: screen;
-  filter: drop-shadow(0 0 16px #42f5e170);
+  filter: drop-shadow(0 0 16px #00e6e670);
 }
 .art-tag {
   position: absolute;
