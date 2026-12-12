@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { Container } from "@/app/components/ui/Container";
 
-const HeroRibbon = dynamic(() => import("@/app/components/visual/HeroRibbon"), { ssr: false });
+const HeroCube = dynamic(() => import("@/app/components/visual/HeroCube"), { ssr: false });
 
 export function Hero() {
   return (
@@ -31,7 +31,7 @@ export function Hero() {
           <div className="relative mx-auto min-w-0 w-full max-w-[650px] lg:ml-auto">
             <div className="pointer-events-none absolute inset-[15%] rounded-full bg-[#24d8d0]/15 blur-[85px]" aria-hidden="true" />
             <div className="relative aspect-[1.05] w-full min-h-[310px] sm:aspect-square">
-              <HeroRibbon />
+              <HeroCube />
             </div>
             <p className="pointer-events-none absolute bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap font-mono text-[0.62rem] uppercase tracking-[0.23em] text-white/45">Form follows possibility</p>
           </div>
