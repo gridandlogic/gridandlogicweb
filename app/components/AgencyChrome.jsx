@@ -20,7 +20,7 @@ export function AgencyFooter() {
         <div className="wrap">
           <div className="closing-social">
             <div className="footer-social">
-              <a href="https://www.linkedin.com/company/gridandlogic/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://www.linkedin.com/company/gridandlogic/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
               <a href="https://github.com/gridandlogic/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               <a
                 href="https://www.instagram.com/gridandlogic/"
@@ -30,7 +30,7 @@ export function AgencyFooter() {
                 Instagram ↗
               </a>
               <a
-                href="https://www.facebook.com/profile.php?id=61592258005096"
+                href="https://www.facebook.com/gridandlogics"
                 target="_blank"
                 rel="noopener noreferrer"
               >

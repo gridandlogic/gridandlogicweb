@@ -28,9 +28,9 @@ export function StructuredData({
       "An independent digital agency and product studio building websites, ecommerce stores, 3D configurators, brand identities, social media management, catalogues, and digital marketing creative for businesses worldwide.",
     sameAs: [
       "https://www.instagram.com/gridandlogic/",
-      "https://www.facebook.com/profile.php?id=61592258005096",
+      "https://www.facebook.com/gridandlogics",
       "https://www.threads.com/@gridandlogic",
-      "https://www.linkedin.com/company/gridandlogic/",
+      "https://www.linkedin.com/company/gridandlogic/home/?viewAsMember=true",
       "https://github.com/gridandlogic/",
     ],
   };

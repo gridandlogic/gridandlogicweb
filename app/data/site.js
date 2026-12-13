@@ -175,7 +175,11 @@ export const socials = [
   },
   {
     label: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61592258005096",
+    href: "https://www.facebook.com/gridandlogics",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/gridandlogic/home/?viewAsMember=true",
   },
   {
     label: "Threads",
