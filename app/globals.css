@@ -429,3 +429,13 @@ body {
   .about-capabilities span { border-bottom: 1px solid var(--color-line); padding-block: 0.9rem; }
   .project-grid { grid-template-columns: 1fr; }
 }
+@keyframes sample-marquee-slide {
+  to { transform: translateX(-50%); }
+}
+.sample-marquee-track { animation: sample-marquee-slide 35s linear infinite; }
+.sample-marquee:hover .sample-marquee-track,
+.sample-marquee:focus-within .sample-marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .sample-marquee-track { animation: none; }
+  .sample-marquee { overflow-x: auto; }
+}
