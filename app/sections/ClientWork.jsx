@@ -1,7 +1,6 @@
 import { Container } from "@/app/components/ui/Container";
 import { Reveal } from "@/app/components/ui/Reveal";
 import { SectionHeading } from "@/app/components/ui/SectionHeading";
-import { ModelVisual } from "@/app/components/visual/ModelVisual";
 
 const groups = [
   {
@@ -12,14 +11,12 @@ const groups = [
     clients: [
       {
         name: "Zaka Engineering Containers & Prefab",
-        model: "house",
         status: "Live website",
         description: "We created Zaka Engineering’s website for its container and prefab solutions, including service pages and design collections.",
         links: [{ label: "Visit website", href: "https://zakaengineeringcontainers.com/" }],
       },
       {
         name: "EV Tech",
-        model: "bike",
         status: "In progress",
         description: "We recently started work on EV Tech’s website. The project is underway.",
         links: [{ label: "EV Tech on Instagram", href: "https://www.instagram.com/evtechologies/" }],
@@ -76,7 +73,6 @@ const groups = [
     clients: [
       {
         name: "Custom Rigs UAE",
-        model: "pc",
         status: "UAE client",
         description: "Part of our international client work. Explore the brand’s public channels.",
         links: [
@@ -125,7 +121,7 @@ export function ClientWork() {
         ) : (
         <ul className="border-b border-line">
           {group.clients.map((client, index) => (
-            <li key={client.name} className={`grid gap-5 border-t border-line py-8 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-8 lg:py-10 ${client.model ? "lg:grid-cols-[9rem_minmax(0,1fr)_minmax(250px,390px)]" : ""}`}>
+            <li key={client.name} className="grid gap-5 border-t border-line py-8 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-8 lg:py-10">
               <Reveal delay={index * 0.06}>
                 <span className="font-mono text-xs uppercase tracking-[0.14em] text-accent">{client.status}</span>
               </Reveal>
@@ -146,7 +142,6 @@ export function ClientWork() {
                   ))}
                 </div>
               </Reveal>
-              {client.model ? <Reveal delay={index * 0.06 + 0.12}><ModelVisual kind={client.model} /></Reveal> : null}
             </li>
           ))}
         </ul>
