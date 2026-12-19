@@ -97,6 +97,32 @@ export function ClientWork() {
           title={group.title}
           lead={group.lead}
         />
+        {group.id === "social-clients" ? (
+          <ul className="grid gap-5 md:grid-cols-2">
+            {group.clients.map((client, index) => (
+              <Reveal key={client.name} as="li" delay={index * 0.1} className="h-full">
+                <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface p-7 transition-[border-color,transform,box-shadow] duration-500 hover:-translate-y-1 hover:border-accent/45 hover:shadow-[0_22px_60px_-35px_rgba(0,230,230,0.25)] sm:p-9">
+                  <div className="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-accent/10 blur-3xl transition-opacity duration-500 group-hover:opacity-100" aria-hidden="true" />
+                  <div className="relative flex items-center justify-between gap-4">
+                    <span className="font-mono text-xs tracking-[0.12em] text-accent">0{index + 1} / SOCIAL</span>
+                    <span className="rounded-full border border-accent/25 bg-accent/5 px-3 py-1.5 text-xs text-accent">{client.status}</span>
+                  </div>
+                  <div className="relative mt-14">
+                    <h3 className="max-w-sm text-h3 text-ink">{client.name}</h3>
+                    <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-dim">{client.description}</p>
+                  </div>
+                  <div className="relative mt-auto flex flex-wrap gap-2 pt-10">
+                    {client.links.map((link) => (
+                      <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center gap-2 rounded-full border border-line px-4 text-xs font-medium text-ink transition-colors hover:border-accent hover:bg-accent/10 hover:text-accent focus-visible:border-accent">
+                        {link.label} <span aria-hidden="true">↗</span>
+                      </a>
+                    ))}
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </ul>
+        ) : (
         <ul className="border-b border-line">
           {group.clients.map((client, index) => (
             <li key={client.name} className={`grid gap-5 border-t border-line py-8 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-8 lg:py-10 ${client.model ? "lg:grid-cols-[9rem_minmax(0,1fr)_minmax(250px,390px)]" : ""}`}>
@@ -124,6 +150,7 @@ export function ClientWork() {
             </li>
           ))}
         </ul>
+        )}
       </Container>
     </section>
   ));

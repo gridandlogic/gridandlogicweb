@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Container } from "@/app/components/ui/Container";
+import { Reveal } from "@/app/components/ui/Reveal";
 
 const samples = [
   { category: "Sneaker ecommerce", name: "Bro’s Shoes", href: "https://bros-shoes.gridandlogic.com/", image: "/samples/bros-shoes.webp" },
@@ -22,13 +23,16 @@ export function Samples() {
           <a href="#website-clients" className="text-sm text-accent hover:underline">Explore client projects ↗</a>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {samples.map((sample) => (
-            <a key={sample.href} href={sample.href} target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-2xl border border-line bg-surface transition-colors hover:border-accent/60">
+          {samples.map((sample, index) => (
+            <Reveal key={sample.href} delay={(index % 4) * 0.07} as="div" className="h-full">
+            <a href={sample.href} target="_blank" rel="noopener noreferrer" className="group block h-full overflow-hidden rounded-2xl border border-line bg-surface transition-[border-color,box-shadow,transform] duration-500 ease-out hover:-translate-y-2 hover:border-accent/60 hover:shadow-[0_20px_55px_-25px_rgba(0,230,230,0.28)] focus-visible:-translate-y-2 focus-visible:border-accent">
               <div className="relative aspect-[4/3] overflow-hidden bg-panel">
-                <Image src={sample.image} alt={`${sample.name} sample website preview`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]" />
+                <Image src={sample.image} alt={`${sample.name} sample website preview`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.07] group-focus-visible:scale-[1.07]" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-canvas/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100" aria-hidden="true" />
               </div>
-              <div className="flex items-end justify-between gap-3 p-5"><div><p className="font-mono text-[0.65rem] uppercase tracking-widest text-accent">{sample.category}</p><h3 className="mt-1 text-xl font-medium text-ink">{sample.name}</h3></div><span className="text-lg text-ink-dim group-hover:text-accent" aria-hidden="true">↗</span></div>
+              <div className="flex items-end justify-between gap-3 p-5"><div><p className="font-mono text-xs uppercase tracking-wider text-accent">{sample.category}</p><h3 className="mt-1 text-xl font-medium text-ink">{sample.name}</h3></div><span className="text-lg text-ink-dim transition-[color,transform] duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-accent group-focus-visible:text-accent" aria-hidden="true">↗</span></div>
             </a>
+            </Reveal>
           ))}
         </div>
       </Container>
