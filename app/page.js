@@ -2,7 +2,6 @@ import { Hero } from "@/app/sections/Hero";
 import { CapabilityStrip } from "@/app/sections/CapabilityStrip";
 import { Services } from "@/app/sections/Services";
 import { Samples } from "@/app/sections/Samples";
-import { FeaturedShowcase } from "@/app/sections/FeaturedShowcase";
 import { SiteIntro } from "@/app/components/SiteIntro";
 import { ClientWork } from "@/app/sections/ClientWork";
 import { Process } from "@/app/sections/Process";
@@ -21,7 +20,6 @@ export default function HomePage() {
       <Hero />
       <CapabilityStrip />
       <Services />
-      <FeaturedShowcase />
       <Samples />
       <ClientWork />
       <Process />
