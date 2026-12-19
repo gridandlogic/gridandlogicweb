@@ -38,11 +38,11 @@ export function StructuredData({
     org,
     {
       "@type": "Person",
-      "@id": siteUrl + "/about/#abdul-ahad-khan",
+      "@id": siteUrl + "/abdul-ahad-khan/#person",
       name: ceo.name,
       jobTitle: "CEO",
       description: ceo.bio,
-      url: siteUrl + "/about/#abdul-ahad-khan",
+      url: siteUrl + "/abdul-ahad-khan/",
       worksFor: { "@id": org["@id"] },
       sameAs: ceo.profiles.map(([, url]) => url),
     },
@@ -50,6 +50,7 @@ export function StructuredData({
       "@type": "WebSite",
       "@id": siteUrl + "/#website",
       name: "Grid & Logic",
+      alternateName: "Grid and Logic",
       url: siteUrl + "/",
       publisher: { "@id": org["@id"] },
     },
@@ -102,6 +103,7 @@ export function StructuredData({
       ...(page.description ? { description: page.description } : {}),
       isPartOf: { "@id": siteUrl + "/#website" },
       about: { "@id": org["@id"] },
+      ...(page.mainEntity ? { mainEntity: page.mainEntity } : {}),
       inLanguage: "en",
     });
     graph.push({

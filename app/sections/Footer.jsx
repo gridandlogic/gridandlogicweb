@@ -1,6 +1,16 @@
 import { Container } from "@/app/components/ui/Container";
 import { Logo } from "@/app/components/ui/Logo";
 import { nav, site, socials } from "@/app/data/site";
+import Link from "next/link";
+
+const sitePages = [
+  { label: "All services", href: "/services/" },
+  { label: "Selected work", href: "/work/" },
+  { label: "3D configurators", href: "/configurators/" },
+  { label: "About Grid & Logic", href: "/about/" },
+  { label: "CEO profile", href: "/abdul-ahad-khan/" },
+  { label: "Privacy policy", href: "/privacy/" },
+];
 
 const SocialGlyph = {
   Instagram: (
@@ -25,9 +35,9 @@ export function Footer() {
       <Container>
         <div className="grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12 lg:py-20">
           <div className="lg:col-span-5">
-            <a href="#home" aria-label={`${site.name} — home`} className="inline-flex">
+            <Link href="/#home" aria-label={`${site.name} — home`} className="inline-flex">
               <Logo />
-            </a>
+            </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-ink-dim">
               Websites, catalogs and social media for brands in Pakistan and internationally.
             </p>
@@ -62,6 +72,13 @@ export function Footer() {
                     href={item.href}
                     className="text-sm text-ink-dim transition-colors hover:text-ink"
                   >
+                    {item.label}
+                  </a>
+                </li>
+              ))}
+              {sitePages.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href} className="text-sm text-ink-dim transition-colors hover:text-ink">
                     {item.label}
                   </a>
                 </li>

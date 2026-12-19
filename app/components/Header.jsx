@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { Container } from "@/app/components/ui/Container";
 import { Button } from "@/app/components/ui/Button";
 import { Logo } from "@/app/components/ui/Logo";
 import { nav, site } from "@/app/data/site";
 import { cn } from "@/app/lib/utils";
 
-const sectionIds = nav.map((item) => item.href.slice(1));
+const sectionIds = nav.map((item) => item.href.split("#")[1]);
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -70,14 +71,14 @@ export function Header() {
     >
       <Container>
         <div className="flex h-16 items-center justify-between gap-6">
-          <a href="#home" className="rounded-sm" aria-label={`${site.name} — home`}>
+          <Link href="/#home" className="rounded-sm" aria-label={`${site.name} — home`}>
             <Logo />
-          </a>
+          </Link>
 
           <nav aria-label="Primary" className="hidden lg:block">
             <ul className="flex items-center gap-1">
               {nav.map((item) => {
-                const isActive = active === item.href.slice(1);
+                const isActive = active === item.href.split("#")[1];
                 return (
                   <li key={item.href}>
                     <a
@@ -104,7 +105,7 @@ export function Header() {
           </nav>
 
           <div className="hidden lg:block">
-            <a href="#contact" className="inline-flex min-h-10 items-center gap-8 rounded-full bg-ink px-5 text-xs font-semibold text-canvas hover:bg-accent">Let’s talk <span aria-hidden="true">↗</span></a>
+            <Link href="/#contact" className="inline-flex min-h-10 items-center gap-8 rounded-full bg-ink px-5 text-xs font-semibold text-canvas hover:bg-accent">Let’s talk <span aria-hidden="true">↗</span></Link>
           </div>
 
           <button
@@ -153,7 +154,7 @@ export function Header() {
                   onClick={() => setMenuOpen(false)}
                   className={cn(
                     "flex items-center justify-between border-b border-line/60 py-4 text-lg transition-colors",
-                    active === item.href.slice(1) ? "text-accent" : "text-ink"
+                    active === item.href.split("#")[1] ? "text-accent" : "text-ink"
                   )}
                 >
                   {item.label}
@@ -163,7 +164,7 @@ export function Header() {
                 </a>
               ))}
               <Button
-                href="#contact"
+                href="/#contact"
                 className="mt-6 w-full"
                 onClick={() => setMenuOpen(false)}
               >

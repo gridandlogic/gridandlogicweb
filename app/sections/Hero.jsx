@@ -20,7 +20,7 @@ export function Hero() {
               Website development &amp; 3D experiences <em className="font-normal text-accent">made to move.</em>
             </h1>
             <p className="mt-5 max-w-[520px] text-base leading-7 text-[#E9F2F3]/70 sm:text-lg">
-              Grid &amp; Logic builds websites, product catalogues, and interactive 3D experiences for brands around the world.
+              Grid &amp; Logic designs and codes custom websites, online stores, and interactive 3D experiences for brands around the world.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a href="#contact" className="inline-flex min-h-12 items-center gap-8 rounded-full bg-accent px-6 text-sm font-semibold text-[#05070B] transition-transform hover:-translate-y-0.5">Tell us about your project <span aria-hidden="true">↗</span></a>

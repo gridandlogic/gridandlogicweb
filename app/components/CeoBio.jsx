@@ -1,4 +1,5 @@
 import { ceo } from "@/app/data/team";
+import Link from "next/link";
 
 export function CeoBio() {
   return (
@@ -11,6 +12,7 @@ export function CeoBio() {
         </div>
         <div>
           <p>{ceo.bio}</p>
+          <Link className="text-link" href="/abdul-ahad-khan/">Read Abdul Ahad Khan&apos;s CEO profile ↗</Link>
           <nav className="profile-links" aria-label="Abdul Ahad Khan profiles">
             {ceo.profiles.map(([name, url]) => (
               <a key={name} href={url} target="_blank" rel="noopener noreferrer">{name} ↗</a>

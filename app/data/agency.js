@@ -5,7 +5,7 @@ export const servicePages = [
     name: "Web development",
     heading: "Websites with a reason to exist.",
     description:
-      "Grid & Logic is a website development agency creating fast, responsive business websites that make your offer clear and turn interest into enquiries.",
+      "Grid & Logic designs and codes custom, responsive business websites that make your offer clear and turn interest into enquiries.",
     tags: "Custom websites · Next.js · Responsive design",
     paragraph:
       "We build marketing websites and digital experiences around your customers. Clear navigation, thoughtful design, accessible interfaces, and fast loading all work together to make the next step easy.",

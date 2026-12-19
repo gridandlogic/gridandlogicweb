@@ -8,7 +8,7 @@ const CALL_SUBJECT = encodeURIComponent("Project enquiry — Grid & Logic");
 export const site = {
   name: "Grid & Logic",
   shortDescription:
-    "Grid & Logic is a website development and digital marketing agency creating websites, catalogs, social media content, and digital experiences for brands in Pakistan and internationally.",
+    "Grid & Logic (Grid and Logic) designs and codes custom websites, online stores, and interactive 3D experiences, with brand and social media services for businesses worldwide.",
   email: "info@gridandlogic.com",
   emailHref: `mailto:info@gridandlogic.com?subject=${CALL_SUBJECT}`,
   phone: "0337 499 2211",
@@ -19,10 +19,11 @@ export const site = {
 };
 
 export const nav = [
-  { label: "Services", href: "#services" },
-  { label: "Our work", href: "#website-clients" },
-  { label: "Samples", href: "#samples" },
-  { label: "The studio", href: "#studio" },
+  { label: "Services", href: "/#services" },
+  { label: "Our work", href: "/#website-clients" },
+  { label: "Samples", href: "/#samples" },
+  { label: "The studio", href: "/#studio" },
+  { label: "CEO", href: "/#ceo" },
 ];
 
 export const heroStats = [

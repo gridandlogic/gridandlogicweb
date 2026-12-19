@@ -6,6 +6,7 @@ export default function sitemap() {
     { path: "/", priority: 1 },
     { path: "/services/", priority: 0.8 },
     { path: "/about/", priority: 0.8 },
+    { path: "/abdul-ahad-khan/", priority: 0.8 },
     { path: "/work/", priority: 0.8 },
     { path: "/configurators/", priority: 0.8 },
     ...projects.map((project) => ({

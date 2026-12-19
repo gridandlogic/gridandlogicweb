@@ -20,7 +20,7 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const title = `${site.name} | Website Development & Social Media Agency`;
+const title = `${site.name} | Custom Website Development & 3D Experiences`;
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -32,6 +32,7 @@ export const metadata = {
   keywords: [
     "Grid & Logic",
     "Grid and Logic",
+    "custom coded websites",
     "website development agency",
     "social media agency",
     "digital marketing agency",
