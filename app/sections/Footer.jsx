@@ -17,19 +17,6 @@ export function Footer() {
   return (
     <footer className="border-t border-line bg-canvas" aria-label="Site footer">
       <Container className="py-12 lg:py-20">
-        <Reveal className="footer-signal relative overflow-hidden rounded-[2rem] border border-accent/20 bg-surface px-7 py-10 sm:px-10 lg:px-14 lg:py-14">
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_80%_50%,rgba(0,230,230,0.15),transparent_55%)]" aria-hidden="true" />
-          <div className="relative flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">Start something worthwhile</p>
-              <h2 className="mt-4 max-w-2xl font-serif text-[clamp(2.4rem,5vw,4.8rem)] leading-[1.05] tracking-tight text-ink">Have a project in mind?<br /><em className="font-normal text-accent">Let&apos;s make it real.</em></h2>
-            </div>
-            <Link href="/#contact" className="inline-flex min-h-12 shrink-0 items-center justify-between gap-8 self-start rounded-full bg-accent px-6 text-sm font-semibold text-canvas transition-[transform,background-color] duration-300 hover:-translate-y-1 hover:bg-ink focus-visible:-translate-y-1 lg:self-auto">
-              Tell us about it <span aria-hidden="true">↗</span>
-            </Link>
-          </div>
-        </Reveal>
-
         <div className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-12 lg:py-20">
           <Reveal delay={0.04}>
             <Link href="/" aria-label={`${site.name} home`} className="inline-flex"><Logo /></Link>

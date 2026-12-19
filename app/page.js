@@ -4,7 +4,6 @@ import { Services } from "@/app/sections/Services";
 import { Samples } from "@/app/sections/Samples";
 import { SiteIntro } from "@/app/components/SiteIntro";
 import { ClientWork } from "@/app/sections/ClientWork";
-import { Process } from "@/app/sections/Process";
 import { Studio } from "@/app/sections/Studio";
 import { CeoFeature } from "@/app/sections/CeoFeature";
 import { Testimonial } from "@/app/sections/Testimonial";
@@ -21,7 +20,6 @@ export default function HomePage() {
       <Services />
       <Samples />
       <ClientWork />
-      <Process />
       <Studio />
       <CeoFeature />
       <Testimonial />

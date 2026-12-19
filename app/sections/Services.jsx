@@ -57,9 +57,9 @@ export function Services() {
 
         <div ref={zone} style={zoneHeight ? { height: zoneHeight } : undefined}>
           <div ref={sticky} className="sticky top-28 [container-type:inline-size]">
-            <ul ref={track} className="flex gap-5 overflow-x-auto px-[8cqw] pb-8 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-[18cqw] lg:px-[31cqw]" aria-label="Services, advanced by page scrolling">
+            <ul ref={track} className="flex gap-5 overflow-x-auto px-[8cqw] py-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-[18cqw] lg:px-[35cqw]" aria-label="Services, advanced by page scrolling">
           {servicePages.map((service, index) => (
-            <li key={service.slug} className="w-[84cqw] shrink-0 sm:w-[64cqw] lg:w-[38cqw]">
+            <li key={service.slug} className={`w-[84cqw] shrink-0 transition-[opacity,transform] duration-500 sm:w-[64cqw] lg:w-[30cqw] ${index === active ? "scale-100 rotate-0 opacity-100" : `scale-[0.94] opacity-65 ${index % 2 ? "rotate-1" : "-rotate-1"}`}`}>
               <Reveal delay={index * 0.08} className="h-full">
                 <Card interactive className="group relative flex h-full min-h-[370px] flex-col overflow-hidden border border-line bg-surface p-7 transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-[0_25px_70px_-40px_rgba(0,230,230,0.25)]">
                   <div className="pointer-events-none absolute inset-0 bg-gridlines-sm opacity-30" aria-hidden="true" />
