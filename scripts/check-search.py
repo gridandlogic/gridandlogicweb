@@ -52,7 +52,7 @@ class Document(HTMLParser):
 
 xml, _ = get('/sitemap.xml')
 urls = [e.text for e in ET.fromstring(xml).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-assert len(urls) == len(set(urls)) == 13, 'Expected 13 distinct sitemap pages'
+assert len(urls) == len(set(urls)) == 16, 'Expected 16 distinct sitemap pages'
 paths = {urlparse(u).path.rstrip('/') or '/' for u in urls}
 titles, canonicals, internal = set(), set(), set()
 for url in urls:

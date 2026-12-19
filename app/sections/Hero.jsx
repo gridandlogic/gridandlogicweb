@@ -10,6 +10,7 @@ export function Hero() {
     <section id="home" className="relative scroll-mt-24 px-3 pt-24 sm:px-5 lg:pt-26">
       <div className="hero-brand-surface relative overflow-hidden rounded-[1.5rem] border border-white/10">
         <div className="pointer-events-none absolute inset-0 bg-gridlines opacity-20" aria-hidden="true" />
+        <div className="pointer-events-none absolute -bottom-8 left-1/2 w-max -translate-x-1/2 select-none font-black text-[clamp(7rem,22vw,26rem)] leading-none tracking-[-0.1em] text-accent/[0.045]" aria-hidden="true">G&amp;L</div>
         <Container className="relative grid min-w-0 grid-cols-1 items-center gap-6 py-14 lg:min-h-[calc(100svh-7rem)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-0 lg:py-10">
           <div className="relative z-10 min-w-0 max-w-[650px]">
             <p className="mb-5 inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-4 py-2 font-mono text-[0.64rem] uppercase tracking-[0.15em] text-white/75">

@@ -5,6 +5,7 @@ import "./reference-blend.css";
 import "./globals.css";
 import { Header } from "@/app/components/Header";
 import { Footer } from "@/app/sections/Footer";
+import { PageTransitions } from "@/app/components/PageTransitions";
 import { site } from "@/app/data/site";
 import { siteUrl } from "@/app/lib/site-url";
 
@@ -81,6 +82,7 @@ export default function RootLayout({ children }) {
           Skip to content
         </a>
         <Header />
+        <PageTransitions />
         {children}
         <Footer />
       </body>

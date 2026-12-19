@@ -35,6 +35,7 @@ export default function About() {
           </div>
           <h1>Where design meets <em>logic.</em></h1>
           <p>{faqs.find(([question]) => question === "What is Grid & Logic?")[1]}</p>
+          <p>Led by <Link href="/abdul-ahad-khan/">Abdul Ahad Khan, CEO of Grid &amp; Logic</Link>.</p>
           <div className="about-capabilities" aria-label="What we do">
             <span><strong>01</strong> Custom coded websites</span>
             <span><strong>02</strong> Interactive 3D</span>
