@@ -67,9 +67,10 @@ export function Footer() {
             </ul>
           </Reveal>
         </div>
+        <div className="overflow-hidden border-t border-line pt-8" aria-hidden="true"><p className="select-none whitespace-nowrap text-center text-[clamp(4rem,16vw,18rem)] font-black leading-[0.8] tracking-[-0.09em] text-accent/[0.11]">GRID &amp; LOGIC</p></div>
         <div className="flex flex-col gap-3 border-t border-line pt-7 text-xs text-ink-faint sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Grid &amp; Logic</p>
-          <div className="flex items-center gap-6"><Link href="/privacy/" className="hover:text-ink">Privacy</Link><Link href="/sitemap.xml" className="hover:text-ink">Sitemap</Link><span>Design meets logic.</span></div>
+          <div className="flex items-center gap-6"><Link href="/privacy/" className="hover:text-ink">Privacy</Link><Link href="/sitemap.xml" className="hover:text-ink">Sitemap</Link><a href="#main" className="text-accent hover:text-ink">Back to top ↑</a></div>
         </div>
       </Container>
     </footer>

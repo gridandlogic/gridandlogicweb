@@ -15,11 +15,11 @@ export function Services() {
           lead="Explore our custom coded websites, ecommerce, 3D experiences, brand design, and digital marketing services."
         />
 
-        <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="flex snap-x snap-mandatory gap-5 overflow-x-auto pb-8 [scrollbar-width:thin] [scrollbar-color:#00E6E6_#101820]">
           {servicePages.map((service, index) => (
-            <li key={service.slug}>
+            <li key={service.slug} className="w-[85vw] max-w-[430px] shrink-0 snap-start sm:w-[55vw] lg:w-[31vw]">
               <Reveal delay={index * 0.08} className="h-full">
-                <Card interactive className="group relative flex h-full flex-col overflow-hidden border border-line bg-surface p-7 transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-[0_25px_70px_-40px_rgba(0,230,230,0.25)]">
+                <Card interactive className="group relative flex h-full min-h-[370px] flex-col overflow-hidden border border-line bg-surface p-7 transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-[0_25px_70px_-40px_rgba(0,230,230,0.25)]">
                   <div className="pointer-events-none absolute inset-0 bg-gridlines-sm opacity-30" aria-hidden="true" />
                   <span className="relative font-mono text-xs tracking-[0.2em] text-accent">0{index + 1} / 07</span>
                   <h3 className="relative mb-4 mt-14 text-[clamp(1.45rem,2vw,2rem)] font-semibold leading-tight tracking-tight text-ink">{service.name}</h3>
@@ -34,6 +34,7 @@ export function Services() {
             </li>
           ))}
         </ul>
+        <p className="mt-3 font-mono text-xs uppercase tracking-widest text-ink-dim">01 / 07 <span className="ml-3 text-accent">← Drag or swipe to explore →</span></p>
       </Container>
     </section>
   );

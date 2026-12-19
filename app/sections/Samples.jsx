@@ -1,6 +1,8 @@
+"use client";
+
 import Image from "next/image";
+import { useRef, useState } from "react";
 import { Container } from "@/app/components/ui/Container";
-import { Reveal } from "@/app/components/ui/Reveal";
 
 const samples = [
   { category: "Sneaker ecommerce", name: "Bro’s Shoes", href: "https://bros-shoes.gridandlogic.com/", image: "/samples/bros-shoes.webp" },
@@ -14,27 +16,43 @@ const samples = [
 ];
 
 export function Samples() {
+  const track = useRef(null);
+  const [active, setActive] = useState(0);
+  function goTo(index) {
+    const next = Math.max(0, Math.min(index, samples.length - 1));
+    const card = track.current?.children[next];
+    if (!card || !track.current) return;
+    track.current.scrollTo({ left: card.offsetLeft - track.current.offsetLeft, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    setActive(next);
+  }
+  function updateActive() {
+    if (!track.current) return;
+    const position = track.current.scrollLeft + track.current.offsetLeft;
+    setActive(Array.from(track.current.children).reduce((best, card, index) => Math.abs(card.offsetLeft - position) < Math.abs(track.current.children[best].offsetLeft - position) ? index : best, 0));
+  }
   return (
-    <section id="samples" className="scroll-mt-24 border-t border-line py-24 lg:py-32">
+    <section id="samples" className="scroll-mt-24 overflow-hidden border-t border-line py-24 lg:py-32">
       <Container>
         <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">02 / Explore the possibilities</p>
-        <div className="mt-5 mb-10 flex flex-wrap items-end justify-between gap-6">
+        <div className="mb-10 mt-5 flex flex-wrap items-end justify-between gap-6">
           <div><h2 className="font-serif text-[clamp(2.7rem,5vw,5rem)] leading-none tracking-tight text-ink">Your industry.<br /><em className="font-normal text-accent">A fresh perspective.</em></h2><p className="mt-5 max-w-2xl text-ink-dim">Explore live website samples and product experiences from Grid &amp; Logic.</p></div>
           <a href="#website-clients" className="text-sm text-accent hover:underline">Explore client projects ↗</a>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {samples.map((sample, index) => (
-            <Reveal key={sample.href} delay={(index % 4) * 0.07} as="div" className="h-full">
-            <a href={sample.href} target="_blank" rel="noopener noreferrer" className="group block h-full overflow-hidden rounded-2xl border border-line bg-surface transition-[border-color,box-shadow,transform] duration-500 ease-out hover:-translate-y-2 hover:border-accent/60 hover:shadow-[0_20px_55px_-25px_rgba(0,230,230,0.28)] focus-visible:-translate-y-2 focus-visible:border-accent">
-              <div className="relative aspect-[4/3] overflow-hidden bg-panel">
-                <Image src={sample.image} alt={`${sample.name} sample website preview`} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.07] group-focus-visible:scale-[1.07]" />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-canvas/40 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-focus-visible:opacity-100" aria-hidden="true" />
-              </div>
-              <div className="flex items-end justify-between gap-3 p-5"><div><p className="font-mono text-xs uppercase tracking-wider text-accent">{sample.category}</p><h3 className="mt-1 text-xl font-medium text-ink">{sample.name}</h3></div><span className="text-lg text-ink-dim transition-[color,transform] duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-accent group-focus-visible:text-accent" aria-hidden="true">↗</span></div>
-            </a>
-            </Reveal>
-          ))}
+        <div ref={track} onScroll={updateActive} className="flex snap-x snap-mandatory gap-5 overflow-x-auto pb-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="Website samples">
+          {samples.map((sample, index) => <a key={sample.href} href={sample.href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${sample.name} sample in a new tab`} className="group relative block w-[88%] shrink-0 snap-start overflow-hidden rounded-[1.75rem] border border-line bg-surface transition-[border-color,transform] duration-500 hover:border-accent/60 focus-visible:border-accent sm:w-[72%] lg:w-[62%]">
+            <div className="relative aspect-[16/10] overflow-hidden bg-panel">
+              <Image src={sample.image} alt={`${sample.name} sample website preview`} fill sizes="(max-width: 640px) 88vw, (max-width: 1024px) 72vw, 62vw" className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.035]" />
+              <div className="absolute inset-0 bg-gradient-to-t from-canvas via-canvas/25 to-transparent" aria-hidden="true" />
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10"><span className="rounded-full border border-ink/30 bg-canvas/70 px-3 py-1.5 font-mono text-[0.65rem] uppercase tracking-wider text-ink backdrop-blur">{sample.category}</span><div className="mt-5 flex items-end justify-between gap-4"><h3 className="text-3xl font-semibold tracking-tight text-ink sm:text-5xl">{sample.name}</h3><span className="grid size-11 shrink-0 place-items-center rounded-full bg-accent text-xl text-canvas transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" aria-hidden="true">↗</span></div></div>
+              <span className="absolute right-6 top-6 rounded-full border border-ink/30 bg-canvas/70 px-3 py-1 font-mono text-xs text-ink backdrop-blur">{String(index + 1).padStart(2, "0")} / {String(samples.length).padStart(2, "0")}</span>
+            </div>
+          </a>)}
         </div>
+        <div className="mt-3 flex items-center justify-between gap-6">
+          <div className="flex flex-wrap gap-2" aria-label="Choose a sample">{samples.map((sample, index) => <button key={sample.href} type="button" onClick={() => goTo(index)} aria-label={`Show ${sample.name}`} aria-current={active === index ? "true" : undefined} className={`h-2 rounded-full transition-[width,background-color] duration-300 ${active === index ? "w-9 bg-accent" : "w-2 bg-ink-faint hover:bg-ink"}`} />)}</div>
+          <div className="flex gap-2"><button type="button" onClick={() => goTo(active - 1)} disabled={active === 0} aria-label="Previous sample" className="grid size-11 place-items-center rounded-full border border-line text-ink transition-colors hover:border-accent hover:text-accent disabled:opacity-30">←</button><button type="button" onClick={() => goTo(active + 1)} disabled={active === samples.length - 1} aria-label="Next sample" className="grid size-11 place-items-center rounded-full border border-line text-ink transition-colors hover:border-accent hover:text-accent disabled:opacity-30">→</button></div>
+        </div>
+        <div className="mt-8 flex gap-3 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="Sample previews">{samples.map((sample, index) => <button key={sample.href} type="button" onClick={() => goTo(index)} aria-label={`Show ${sample.name}`} className={`relative aspect-[4/3] w-28 shrink-0 overflow-hidden rounded-xl border-2 transition-[border-color,opacity] sm:w-36 ${active === index ? "border-accent opacity-100" : "border-transparent opacity-60 hover:opacity-100"}`}><Image src={sample.image} alt="" fill sizes="144px" className="object-cover object-top" /></button>)}</div>
       </Container>
     </section>
   );
