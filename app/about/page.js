@@ -2,6 +2,7 @@ import { CeoBio } from "@/app/components/CeoBio";
 import Link from "next/link";
 import { StructuredData } from "@/app/components/StructuredData";
 import { servicePages, faqs } from "@/app/data/agency";
+import { Reveal } from "@/app/components/ui/Reveal";
 export const metadata = {
   title: "About Our Digital Agency",
   description:
@@ -16,7 +17,7 @@ export const metadata = {
 };
 export default function About() {
   return (
-    <main id="main">
+    <main id="main" className="about-page">
       <StructuredData
         page={{
           path: "/about/",
@@ -32,15 +33,20 @@ export default function About() {
           <div className="eyebrow" style={{ marginTop: 35 }}>
             Design meets logic
           </div>
-          <h1>What is Grid & Logic?</h1>
+          <h1>Where design meets <em>logic.</em></h1>
           <p>{faqs.find(([question]) => question === "What is Grid & Logic?")[1]}</p>
+          <div className="about-capabilities" aria-label="What we do">
+            <span><strong>01</strong> Custom coded websites</span>
+            <span><strong>02</strong> Interactive 3D</span>
+            <span><strong>03</strong> Brand &amp; content</span>
+          </div>
         </div>
       </section>
-      <section className="section wrap content-grid">
+      <Reveal as="section" className="section wrap content-grid about-intro">
         <div>
           <h2>One agency. Connected skills.</h2>
           <p>
-            We connect visual identity, website design, frontend development,
+            We connect visual identity, custom coded websites, frontend development,
             and digital marketing creative. A project can focus on a single
             service or bring several skills together around a launch.
           </p>
@@ -55,8 +61,8 @@ export default function About() {
         <div>
           <h2>Talk directly with us.</h2>
           <p>
-            Use the name Grid & Logic, or Grid and Logic, when looking for our
-            studio. Our official website is gridandlogic.com.
+            Tell us what you want to build. You will speak directly with the
+            people shaping the work, from the first discussion through launch.
           </p>
           <p>
             Email:{" "}
@@ -72,9 +78,9 @@ export default function About() {
             Start a conversation ↗
           </Link>
         </div>
-      </section>
+      </Reveal>
       <CeoBio />
-      <section className="section wrap" aria-labelledby="author-bio-title">
+      <Reveal as="section" className="section wrap about-editorial" aria-labelledby="author-bio-title">
         <div className="content-grid">
           <div>
             <div className="eyebrow">Editorial team</div>
@@ -91,8 +97,8 @@ export default function About() {
             </Link>
           </div>
         </div>
-      </section>
-      <section className="section wrap">
+      </Reveal>
+      <Reveal as="section" className="section wrap about-services">
         <h2>How we can help</h2>
         <div className="service-links">
           {servicePages.map((s) => (
@@ -106,7 +112,7 @@ export default function About() {
             </a>
           ))}
         </div>
-      </section>
+      </Reveal>
     </main>
   );
 }

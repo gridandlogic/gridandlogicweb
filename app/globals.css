@@ -324,3 +324,108 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Shared inner-page rhythm, with a stronger editorial treatment for About. */
+.page-hero {
+  padding: clamp(8rem, 13vw, 11rem) 0 clamp(4.5rem, 7vw, 7rem);
+  background:
+    radial-gradient(circle at 78% 38%, rgb(0 230 230 / 12%), transparent 42%),
+    linear-gradient(180deg, #0b1218, #05070b);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.page-hero h1 {
+  max-width: 920px;
+  color: var(--color-ink);
+  font-size: clamp(3.1rem, 7vw, 6.3rem);
+  line-height: 1.03;
+  letter-spacing: -0.055em;
+}
+
+.page-hero p {
+  max-width: 720px;
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.7;
+}
+
+.about-page .page-hero h1 em { color: var(--color-accent); font-weight: 400; }
+
+.about-capabilities {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 850px;
+  margin-top: clamp(3rem, 6vw, 5rem);
+  border-top: 1px solid var(--color-line-bright);
+}
+
+.about-capabilities span {
+  display: flex;
+  gap: 1rem;
+  padding-top: 1.2rem;
+  color: var(--color-ink);
+  font-size: 0.9rem;
+}
+
+.about-capabilities strong { color: var(--color-accent); font: 500 0.75rem var(--font-mono); }
+.about-page .section { padding-top: clamp(4rem, 7vw, 6rem); padding-bottom: clamp(4rem, 7vw, 6rem); }
+.about-page .content-grid { gap: clamp(2rem, 6vw, 6rem); }
+.about-page .content-grid h2 { margin-bottom: 1.5rem; font-size: clamp(1.7rem, 3vw, 2.5rem); }
+.about-page .content-grid p { font-size: 1rem; line-height: 1.75; }
+.about-intro > div { border-top: 1px solid var(--color-line-bright); padding-top: 2rem; }
+.about-page .ceo-bio { background: radial-gradient(circle at 15% 15%, rgb(0 230 230 / 9%), transparent 45%); }
+.about-page .ceo-bio .content-grid { align-items: start; }
+.about-services .service-links { gap: 1rem; margin-top: 2rem; }
+.about-services .service-link {
+  padding: 1.6rem;
+  border: 1px solid var(--color-line);
+  border-radius: 1.25rem;
+  background: var(--color-surface);
+  transition: border-color 250ms ease, transform 250ms ease;
+}
+.about-services .service-link:hover,
+.about-services .service-link:focus-visible { border-color: var(--color-accent); transform: translateY(-4px); }
+.about-services .service-link p { font-size: 0.9rem; line-height: 1.6; }
+
+.service-list { display: grid; gap: 0.8rem; border: 0; }
+.service-list .service-row {
+  border: 1px solid var(--color-line);
+  border-radius: 1.25rem;
+  padding: clamp(1.2rem, 2.5vw, 2rem);
+  background: var(--color-surface);
+  transition: border-color 250ms ease, background-color 250ms ease, transform 250ms ease;
+}
+.service-list .service-row:hover,
+.service-list .service-row:focus-visible { background: var(--color-panel); border-color: var(--color-accent); transform: translateY(-3px); }
+.service-list .service-row .tags { color: var(--color-ink-dim); font-size: 0.75rem; }
+.service-list .service-row p { color: var(--color-ink-dim); font-size: 0.9rem; line-height: 1.6; }
+.service-list .service-row .num { color: var(--color-accent); font-size: 0.75rem; }
+.service-list .service-row .circle { border-color: var(--color-line-bright); }
+
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.project-grid .project { overflow: hidden; border: 1px solid var(--color-line); border-radius: 1.25rem; background: var(--color-surface); transition: border-color 250ms ease, transform 250ms ease; }
+.project-grid .project:hover,
+.project-grid .project:focus-within { border-color: var(--color-accent); transform: translateY(-4px); }
+.project-grid .case-image { display: block; width: 100%; height: auto; aspect-ratio: 1.6; object-fit: cover; object-position: top; }
+.project-grid .project h2 { padding: 1.5rem 1.5rem 0; font-size: clamp(1.4rem, 2vw, 2rem); }
+.project-grid .project p { padding: 0 1.5rem; color: var(--color-ink-dim); font-size: 0.95rem; line-height: 1.6; }
+.project-grid .project > .text-link { display: inline-block; margin: 0 1.5rem 1.5rem; }
+
+.footer-signal::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+  transform: translateX(-100%);
+  animation: footer-scan 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes footer-scan { 45%, 100% { transform: translateX(100%); } }
+
+@media (max-width: 760px) {
+  .about-capabilities { grid-template-columns: 1fr; gap: 0; }
+  .about-capabilities span { border-bottom: 1px solid var(--color-line); padding-block: 0.9rem; }
+  .project-grid { grid-template-columns: 1fr; }
+}
