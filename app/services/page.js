@@ -4,7 +4,7 @@ import { StructuredData } from "@/app/components/StructuredData";
 export const metadata = {
   title: "Website, Ecommerce & 3D Agency Services",
   description:
-    "Explore website development, ecommerce, 3D configurators, and digital design services from Grid & Logic, a remote agency based in Karachi, Pakistan.",
+    "Explore website development, ecommerce, 3D configurators, and digital design services from Grid & Logic, a remote digital agency operating from Karachi, Pakistan.",
   alternates: { canonical: "/services/" },
 };
 export default function Services() {

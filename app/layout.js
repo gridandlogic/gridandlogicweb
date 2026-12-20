@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./legacy-pages.css";
 import "./agency-motion.css";
 import "./reference-blend.css";
@@ -9,15 +9,15 @@ import { PageTransitions } from "@/app/components/PageTransitions";
 import { site } from "@/app/data/site";
 import { siteUrl } from "@/app/lib/site-url";
 
-const geistSans = Geist({
+const geistSans = localFont({
+  src: "../public/fonts/geist-latin.woff2",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: "../public/fonts/geist-mono-latin.woff2",
   variable: "--font-geist-mono",
-  subsets: ["latin"],
   display: "swap",
 });
 

@@ -25,7 +25,7 @@ export function StructuredData({
     },
     telephone: "+923374992211",
     description:
-      "A remote digital agency based in Karachi, Pakistan, building websites, ecommerce stores, 3D configurators, brand identities, social media creative, and product catalogues for clients worldwide.",
+      "A remote digital agency operating from Karachi, Pakistan, building websites, ecommerce stores, 3D configurators, brand identities, social media creative, and product catalogues for clients worldwide.",
     location: { "@type": "Place", name: "Karachi, Pakistan" },
     areaServed: ["Pakistan", "Worldwide"],
     sameAs: [

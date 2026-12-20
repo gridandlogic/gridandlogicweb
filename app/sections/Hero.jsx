@@ -27,7 +27,7 @@ export function Hero() {
               <a href="#contact" className="inline-flex min-h-12 items-center gap-8 rounded-full bg-accent px-6 text-sm font-semibold text-[#05070B] transition-transform hover:-translate-y-0.5">Tell us about your project <span aria-hidden="true">↗</span></a>
               <a href="#samples" className="inline-flex min-h-12 items-center gap-6 px-2 text-sm text-[#E9F2F3]/85 hover:text-[#E9F2F3]">Explore our samples <span aria-hidden="true">↗</span></a>
             </div>
-            <p className="mt-8 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-white/45">Remote agency based in <a href="/karachi/" className="underline decoration-accent/50 underline-offset-4 hover:text-accent">Karachi, Pakistan</a>. Working worldwide.</p>
+            <p className="mt-8 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-white/45">Remote digital agency operating from <a href="/karachi/" className="underline decoration-accent/50 underline-offset-4 hover:text-accent">Karachi, Pakistan</a>. Working worldwide.</p>
           </div>
           <div className="relative mx-auto min-w-0 w-full max-w-[650px] lg:ml-auto">
             <div className="pointer-events-none absolute inset-[15%] rounded-full bg-accent/20 blur-[85px]" aria-hidden="true" />

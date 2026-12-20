@@ -26,9 +26,19 @@ export async function generateMetadata({ params }) {
   return {
     title:
       slug === "web-development"
-        ? "Website Development Agency"
-        : s.name + " Agency",
-    description: s.description,
+        ? "Website Development Agency in Karachi, Pakistan"
+        : slug === "ecommerce"
+          ? "Ecommerce Website Development in Pakistan"
+          : slug === "catalogue-design"
+            ? "Product Catalogue Design in Pakistan"
+            : slug === "digital-marketing"
+              ? "Social Media Management in Pakistan"
+              : slug === "branding"
+                ? "Brand Identity & Design in Pakistan"
+                : slug === "seo-performance"
+                  ? "Technical SEO & Website Performance in Pakistan"
+                  : `${s.name} in Pakistan`,
+    description: `${s.description} Grid & Logic is a remote digital agency operating from Karachi, Pakistan, and working with clients worldwide.`,
     alternates: { canonical: `/services/${s.slug}/` },
     openGraph: {
       title: s.name + " | Grid & Logic",
