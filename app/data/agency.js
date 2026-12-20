@@ -109,7 +109,7 @@ export const faqs = [
   ["Do you manage social media for businesses?", "Yes. Grid & Logic offers social media management, content planning, and branded creative for businesses. We manage the social media presence of Zaka Engineering Container & Prefab, alongside the website and catalogue we created for the business."],
   [
     "What is Grid & Logic?",
-    "Grid & Logic, also written Grid and Logic, is a remote digital agency and product studio working with brands worldwide. We design and build websites, ecommerce stores, and 3D product configurators, alongside brand identity, social content, and digital marketing creative.",
+    "Grid & Logic, also written Grid and Logic, is a remote digital agency based in Karachi, Pakistan, working with brands worldwide. We design and build websites, ecommerce stores, and 3D product configurators, alongside brand identity, social content, and digital marketing creative.",
   ],
   [
     "What services does Grid & Logic offer?",

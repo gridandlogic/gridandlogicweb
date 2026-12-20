@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const title = `${site.name} | Custom Website Development & 3D Experiences`;
+const title = `${site.name} | Web Development & 3D Agency in Karachi`;
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -30,16 +30,6 @@ export const metadata = {
     template: `%s — ${site.name}`,
   },
   description: site.shortDescription,
-  keywords: [
-    "Grid & Logic",
-    "Grid and Logic",
-    "custom coded websites",
-    "website development agency",
-    "social media agency",
-    "digital marketing agency",
-    "catalog design",
-    "product configurator",
-  ],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

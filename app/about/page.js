@@ -6,7 +6,7 @@ import { Reveal } from "@/app/components/ui/Reveal";
 export const metadata = {
   title: "About Our Digital Agency",
   description:
-    "Meet CEO Abdul Ahad Khan and Grid & Logic, a digital agency for website development, 3D configurators, social media management, and catalogue design.",
+    "Meet CEO Abdul Ahad Khan and Grid & Logic, a remote Karachi agency building custom websites, ecommerce stores, 3D configurators, and brand experiences.",
   alternates: { canonical: "/about/" },
   openGraph: {
     title: "About Grid & Logic",

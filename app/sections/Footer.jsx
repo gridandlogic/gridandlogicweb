@@ -8,6 +8,7 @@ import { site, socials } from "@/app/data/site";
 const pages = [
   { label: "Home", href: "/" },
   { label: "About the studio", href: "/about/" },
+  { label: "Karachi web development", href: "/karachi/" },
   { label: "Abdul Ahad Khan, CEO", href: "/abdul-ahad-khan/" },
   { label: "Selected work", href: "/work/" },
   { label: "3D configurator packages", href: "/configurators/" },
@@ -20,7 +21,7 @@ export function Footer() {
         <div className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-12 lg:py-20">
           <Reveal delay={0.04}>
             <Link href="/" aria-label={`${site.name} home`} className="inline-flex"><Logo /></Link>
-            <p className="mt-5 max-w-xs text-sm leading-7 text-ink-dim">We design and code custom websites, online stores, and 3D experiences for ambitious brands worldwide.</p>
+            <p className="mt-5 max-w-xs text-sm leading-7 text-ink-dim">A remote agency based in Karachi, Pakistan. We design and code websites, online stores, and 3D experiences for brands worldwide.</p>
             <ul className="mt-6 flex flex-wrap gap-2">
               {socials.map((social) => (
                 <li key={social.label}>

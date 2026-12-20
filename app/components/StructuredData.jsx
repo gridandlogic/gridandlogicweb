@@ -12,7 +12,7 @@ export function StructuredData({
     "@type": "Organization",
     "@id": siteUrl + "/#organization",
     name: "Grid & Logic",
-    alternateName: ["Grid and Logic", "Gridandlogic"],
+    alternateName: ["Grid and Logic", "Grid Logic", "Gridandlogic"],
     url: siteUrl + "/",
     logo: siteUrl + "/icon-512.png",
     email: "info@gridandlogic.com",
@@ -25,7 +25,9 @@ export function StructuredData({
     },
     telephone: "+923374992211",
     description:
-      "An independent digital agency and product studio building websites, ecommerce stores, 3D configurators, brand identities, social media management, catalogues, and digital marketing creative for businesses worldwide.",
+      "A remote digital agency based in Karachi, Pakistan, building websites, ecommerce stores, 3D configurators, brand identities, social media creative, and product catalogues for clients worldwide.",
+    location: { "@type": "Place", name: "Karachi, Pakistan" },
+    areaServed: ["Pakistan", "Worldwide"],
     sameAs: [
       "https://www.instagram.com/gridandlogic/",
       "https://www.facebook.com/gridandlogics",
@@ -50,7 +52,7 @@ export function StructuredData({
       "@type": "WebSite",
       "@id": siteUrl + "/#website",
       name: "Grid & Logic",
-      alternateName: "Grid and Logic",
+      alternateName: ["Grid and Logic", "Grid Logic", "Gridandlogic"],
       url: siteUrl + "/",
       publisher: { "@id": org["@id"] },
     },
