@@ -21,7 +21,7 @@ const geistMono = localFont({
   display: "swap",
 });
 
-const title = `${site.name} | Web Development & 3D Agency in Karachi`;
+const title = `${site.name} | Custom Web Development & 3D Configurators`;
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

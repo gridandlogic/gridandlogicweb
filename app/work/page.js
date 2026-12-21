@@ -3,7 +3,7 @@ import Link from "next/link";
 import { projects } from "@/app/data/search-content";
 import { StructuredData } from "@/app/components/StructuredData";
 export const metadata = {
-  title: "Selected Website Projects",
+  title: "Website Development & 3D Configurator Portfolio",
   description:
     "Explore Grid & Logic’s work with Xach Media and Zaka Engineering, including agency websites, catalogue design, and social media management.",
   alternates: { canonical: "/work/" },

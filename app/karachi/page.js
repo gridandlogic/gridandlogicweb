@@ -3,11 +3,11 @@ import Image from "next/image";
 import { StructuredData } from "@/app/components/StructuredData";
 
 export const metadata = {
-  title: "Web Development Agency in Karachi, Pakistan",
+  title: "Custom Web Development Agency in Karachi, Pakistan",
   description: "Grid & Logic is a remote digital agency operating from Karachi, building custom websites, ecommerce stores, and 3D product configurators for businesses worldwide.",
   alternates: { canonical: "/karachi/" },
   openGraph: {
-    title: "Web Development in Karachi | Grid & Logic",
+    title: "Custom Web Development in Karachi | Grid & Logic",
     description: "Custom websites, ecommerce stores, and 3D product configurators from a remote digital agency operating from Karachi, Pakistan.",
     url: "/karachi/",
   },

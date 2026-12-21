@@ -8,7 +8,7 @@ const CALL_SUBJECT = encodeURIComponent("Project enquiry — Grid & Logic");
 export const site = {
   name: "Grid & Logic",
   shortDescription:
-    "Grid & Logic is a remote digital agency operating from Karachi, Pakistan, building custom websites, ecommerce stores, and 3D product configurators for clients worldwide.",
+    "Custom coded websites, ecommerce stores, and interactive 3D product configurators by Grid & Logic, a remote digital agency operating from Karachi, Pakistan.",
   email: "info@gridandlogic.com",
   emailHref: `mailto:info@gridandlogic.com?subject=${CALL_SUBJECT}`,
   phone: "0337 499 2211",
