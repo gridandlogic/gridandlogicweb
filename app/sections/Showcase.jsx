@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Container } from "@/app/components/ui/Container";
 
 const demos = [
-  ["Container", "Container Studio", "Explore the layout, change the roof and compare exterior finishes.", "https://container.gridandlogic.com/"],
+  ["Container", "Container Studio", "Explore the layout, change the roof and compare exterior finishes.", "https://container.gridandlogic.com/?studio=family&view=exterior"],
   ["Pergola", "Pergola Studio", "Orbit the frame, open the louvres or switch to a night view.", "https://pergola.gridandlogic.com/"],
   ["Sofa", "Marlow sofa", "Compare upholstery and finishes on a single modular sofa.", "https://sofa.gridandlogic.com/studio?model=marlow&finish=boucle"],
 ];

@@ -94,8 +94,7 @@ export function Samples() {
             </div>
           </a>)}
         </div></div>
-        <div className="mt-3 flex items-center justify-between gap-6">
-          <div className="flex flex-wrap gap-2" aria-label="Choose a sample">{samples.map((sample, index) => <button key={sample.href} type="button" onClick={() => goTo(index)} aria-label={`Show ${sample.name}`} aria-current={active === index ? "true" : undefined} className={`h-2 rounded-full transition-[width,background-color] duration-300 ${active === index ? "w-9 bg-accent" : "w-2 bg-ink-faint hover:bg-ink"}`} />)}</div>
+        <div className="mt-3 flex items-center justify-center">
           <div className="flex gap-2"><button type="button" onClick={() => goTo(active - 1)} aria-label="Previous sample" className="grid size-11 place-items-center rounded-full border border-line text-ink transition-colors hover:border-accent hover:text-accent">←</button><button type="button" onClick={() => goTo(active + 1)} aria-label="Next sample" className="grid size-11 place-items-center rounded-full border border-line text-ink transition-colors hover:border-accent hover:text-accent">→</button></div>
         </div>
         <div className="sample-marquee mt-8 overflow-hidden" aria-label="Sample previews"><div className="sample-marquee-track flex w-max gap-3">{[...samples, ...samples].map((sample, index) => <button key={`${sample.href}-${index}`} type="button" onClick={() => goTo(index % samples.length)} aria-label={`Show ${sample.name}`} className={`relative aspect-[4/3] w-28 shrink-0 overflow-hidden rounded-xl border-2 transition-[border-color,opacity] sm:w-36 ${active === index % samples.length ? "border-accent opacity-100" : "border-transparent opacity-60 hover:opacity-100"}`}><Image src={sample.image} alt="" fill sizes="144px" className="object-cover object-top" /></button>)}</div></div>
