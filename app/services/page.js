@@ -2,7 +2,7 @@ import Link from "next/link";
 import { servicePages } from "@/app/data/agency";
 import { StructuredData } from "@/app/components/StructuredData";
 export const metadata = {
-  title: "Custom Web Development, Ecommerce & 3D Services Pakistan",
+  title: "Web Development, 3D & Custom Software in Pakistan",
   description:
     "Explore website development, ecommerce, 3D configurators, and digital design services from Grid & Logic, a remote digital agency operating from Karachi, Pakistan.",
   alternates: { canonical: "/services/" },
@@ -28,8 +28,7 @@ export default function Services() {
             great execution.
           </h1>
           <p>
-            From the brand people discover to the website they buy from. Explore
-            the skills we bring to your business.
+            We build websites, online stores and 3D configurators, as well as custom product and school management software.
           </p>
         </div>
       </section>

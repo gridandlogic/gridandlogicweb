@@ -1,3 +1,4 @@
+import ServiceExample from "./ServiceExample";
 import Image from "next/image";
 import Link from "next/link";
 import { ConfiguratorFaq, ConfiguratorLinks, enquiryUrl, lightingDemo, OfferTable } from "./ConfiguratorOffer";
@@ -27,6 +28,7 @@ export function CustomConfiguratorPage({ service }) {
           </div>
         </div>
       </section>
+      <div className="wrap max-w-4xl"><ServiceExample slug="3d-configurators" /></div>
       <section className="section wrap offer-copy">
         <h2>What can a custom 3D product configurator do?</h2>
         <p><strong>It turns your product options and compatibility rules into an interactive buying experience.</strong> Let customers change finishes, inspect the result, or assemble compatible components, then carry their choices into checkout or a quote request.</p>

@@ -1,6 +1,14 @@
 // Editorial content based on the agency's stated services and project scope.
 // Keep prices, dates, client quotes and measured results out until substantiated.
 export const serviceAnswers = {
+  "product-management-software": [
+    ["Can we move our existing catalogue from spreadsheets?", "Yes. We can map columns to product fields, flag duplicate SKUs and review a sample import with your team before migrating the full catalogue."],
+    ["What do you need for an estimate?", "Tell us how many products, variants and locations you manage, who updates stock and which sales channels need to share data."],
+  ],
+  "school-management-software": [
+    ["Can the software follow our grading system?", "We can plan subject weightings, grade boundaries and report layouts around your assessment policy. A blank report card helps us understand the format."],
+    ["What should we share for a proposal?", "Send approximate class sizes, the modules you need and blank examples of your forms. We do not need student names or personal records for an estimate."],
+  ],
   "catalogue-design": [["What do you need to create a product catalogue?", "Share your product list, specifications, approved descriptions, logo, and product images. We agree the page count, file formats, and revision process before designing the catalogue."], ["Can you add the catalogue to our website?", "Yes. A website download page can be included in the scope so customers can access your published catalogue."]],
   "web-development": [
     [

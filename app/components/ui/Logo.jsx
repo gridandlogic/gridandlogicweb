@@ -2,14 +2,11 @@ import Image from "next/image";
 import { site } from "@/app/data/site";
 import { cn } from "@/app/lib/utils";
 
-/**
- * The logo file already carries the brand cyan (#00E6E6), so it needs no
- * recolouring — it is rendered as-is next to the wordmark. When the wordmark is
- * shown the mark is decorative; when it is hidden the mark carries the alt text.
- */
+
 export function Logo({ className, showWordmark = true, size = 38 }) {
   return (
-    <span className={cn("flex items-center gap-3", className)}>
+    <span className={cn("flex items-center gap-2.5", className)}>
+      <span className="studio-mark shrink-0" style={{ width: size, height: size }}>
       <Image
         src={site.logo}
         alt={showWordmark ? "" : site.name}
@@ -18,9 +15,10 @@ export function Logo({ className, showWordmark = true, size = 38 }) {
         priority
         className="shrink-0"
       />
+      </span>
       {showWordmark ? (
-        <span className="text-[1.02rem] font-semibold tracking-tight text-white">
-          Grid <span className="text-white">&amp;</span> Logic
+        <span className="text-[1.08rem] font-bold tracking-[-0.045em] text-ink">
+          Grid <span className="text-ink">&amp;</span> Logic
         </span>
       ) : null}
     </span>

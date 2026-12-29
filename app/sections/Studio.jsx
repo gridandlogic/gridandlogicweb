@@ -12,7 +12,7 @@ const principles = [
 
 export function Studio() {
   return (
-    <section id="studio" className="scroll-mt-24 border-t border-line py-24 lg:py-32">
+    <section id="studio" className="scroll-mt-24 border-t border-line py-16 lg:py-24">
       <Container className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-20">
         <div>
         <Reveal>

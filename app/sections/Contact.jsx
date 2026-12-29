@@ -12,7 +12,7 @@ const channels = [
 
 export function Contact() {
   return (
-    <section id="contact" className="scroll-mt-24 border-t border-line py-24 lg:py-32">
+    <section id="contact" className="scroll-mt-24 border-t border-line py-16 lg:py-24">
       <Container>
         <Reveal>
           <Eyebrow index="06">Contact</Eyebrow>

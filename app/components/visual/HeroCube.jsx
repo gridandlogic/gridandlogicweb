@@ -98,8 +98,8 @@ export default function HeroCube() {
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 50);
     camera.position.set(0, 0, 8.1);
-    scene.add(new THREE.HemisphereLight(0xe9f2f3, 0x05070b, 1.6));
-    const key = new THREE.DirectionalLight(0xe9f2f3, 2.6);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x05070b, 1.6));
+    const key = new THREE.DirectionalLight(0xffffff, 2.6);
     key.position.set(-3, 5, 6);
     scene.add(key);
     const rim = new THREE.DirectionalLight(0x00e6e6, 1.8);

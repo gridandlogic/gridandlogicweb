@@ -63,14 +63,14 @@ export function Header() {
   return (
     <header
       className={cn(
-        "fixed inset-x-3 top-3 z-50 overflow-visible rounded-full border border-white/10 transition-colors duration-300 sm:inset-x-5",
+        "fixed inset-x-3 top-3 z-50 overflow-visible rounded-full border border-line transition-colors duration-300 sm:inset-x-5",
         scrolled || menuOpen
-          ? "bg-canvas/95 shadow-xl backdrop-blur-xl"
-          : "bg-[#070c0e]/95 backdrop-blur-xl"
+          ? "bg-canvas/95 shadow-md backdrop-blur-xl"
+          : "bg-canvas/95 backdrop-blur-xl"
       )}
     >
       <Container>
-        <div className="flex h-16 items-center justify-between gap-6">
+        <div className="flex h-14 items-center justify-between gap-6">
           <Link href="/#home" className="rounded-sm" aria-label={`${site.name} — home`}>
             <Logo />
           </Link>

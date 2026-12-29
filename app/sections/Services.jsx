@@ -1,84 +1,109 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { PergolaViews } from "./PergolaViews";
+import Image from "next/image";
+import Link from "next/link";
+import { useRef, useState } from "react";
 import { Container } from "@/app/components/ui/Container";
-import { Card } from "@/app/components/ui/Card";
-import { Reveal } from "@/app/components/ui/Reveal";
-import { SectionHeading } from "@/app/components/ui/SectionHeading";
 import { servicePages } from "@/app/data/agency";
 
-export function Services() {
-  const zone = useRef(null);
-  const sticky = useRef(null);
-  const track = useRef(null);
-  const [zoneHeight, setZoneHeight] = useState(null);
-  const [active, setActive] = useState(0);
+const goals = [
+  ["web-development", "Build or redesign a website", "dental-clinic.webp", "Help visitors understand your services, find answers and book an appointment or request a quote."],
+  ["ecommerce", "Sell products online", "clothing-sample.webp", "Take shoppers from browsing your collection to selecting a size, adding to their cart and checking out."],
+  ["3d-configurators", "Let customers customise products", "02-Front.jpg", "Let buyers rotate a product, compare finishes and preview their choices before asking for a price."],
+  ["product-management-software", "Track products and stock", null, "Manage sizes, colours, prices and stock counts in one place. See which variants need reordering."],
+  ["school-management-software", "Manage a school", "school-dashboard.png", "Give teachers an attendance register and give office staff tools for admissions, fees and results."],
+  ["catalogue-design", "Create a product catalogue", "lights.webp", "Turn product photos, specifications and options into a catalogue buyers can browse or download."],
+  ["branding", "Design a brand identity", "perfume.webp", "Build a consistent look for your packaging, storefront and social posts with a logo, colours and typography."],
+  ["digital-marketing", "Plan social media content", "bros-shoes.webp", "Plan a launch calendar, design posts and coordinate publishing across Instagram and Facebook."],
+  ["seo-performance", "Improve search visibility", null, "Find pages that search engines miss, fix broken navigation and identify what slows down your site."],
+];
 
-  useEffect(() => {
-    let frame = 0;
-    let distance = 0;
-    function measure() {
-      if (!track.current || !sticky.current) return;
-      distance = Math.max(0, track.current.scrollWidth - track.current.clientWidth);
-      setZoneHeight(Math.ceil(distance + sticky.current.offsetHeight));
-      sync();
-    }
-    function sync() {
-      window.cancelAnimationFrame(frame);
-      frame = window.requestAnimationFrame(() => {
-        if (!zone.current || !track.current) return;
-        const progress = distance ? Math.max(0, Math.min(1, (112 - zone.current.getBoundingClientRect().top) / distance)) : 0;
-        track.current.scrollLeft = progress * distance;
-        setActive(Math.min(servicePages.length - 1, Math.round(progress * (servicePages.length - 1))));
-      });
-    }
-    const resize = new ResizeObserver(measure);
-    if (track.current) resize.observe(track.current);
-    window.addEventListener("resize", measure);
-    window.addEventListener("scroll", sync, { passive: true });
-    measure();
-    return () => {
-      resize.disconnect();
-      window.removeEventListener("resize", measure);
-      window.removeEventListener("scroll", sync);
-      window.cancelAnimationFrame(frame);
-    };
-  }, []);
-
+function Thumbnail({ slug, image }) {
   return (
-    <section id="services" className="scroll-mt-24 py-24 lg:py-32">
-      <Container>
-        <SectionHeading
-          index="01"
-          eyebrow="Services & Expertise"
-          title="Digital work that moves brands forward"
-          lead="Explore our custom coded websites, ecommerce, 3D experiences, brand design, and digital marketing services."
-        />
+    <span aria-hidden="true" className="relative h-9 w-14 shrink-0 overflow-hidden rounded-md border border-line bg-panel">
+      {image ? (
+        <Image src={`/samples/${image}`} alt="" fill sizes="56px" className="object-cover motion-safe:transition-transform motion-safe:group-hover:scale-110" />
+      ) : (
+        <svg viewBox="0 0 56 36" className="w-full text-accent" fill="none" stroke="currentColor" strokeWidth="2">
+          {slug === "seo-performance" ? <path d="M5 28L16 16L25 22L39 9L44 14L51 6M43 6H51V14" /> :
+            <path d="M8 8H48M8 16H34M8 24H42M8 30H22" strokeWidth="4" />}
+        </svg>
+      )}
+    </span>
+  );
+}
 
-        <div ref={zone} style={zoneHeight ? { height: zoneHeight } : undefined}>
-          <div ref={sticky} className="sticky top-28 [container-type:inline-size]">
-            <ul ref={track} className="flex gap-5 overflow-x-auto px-[8cqw] py-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-[18cqw] lg:px-[35cqw]" aria-label="Services, advanced by page scrolling">
-          {servicePages.map((service, index) => (
-            <li key={service.slug} className={`w-[84cqw] shrink-0 transition-[opacity,transform] duration-500 sm:w-[64cqw] lg:w-[30cqw] ${index === active ? "scale-100 rotate-0 opacity-100" : `scale-[0.94] opacity-65 ${index % 2 ? "rotate-1" : "-rotate-1"}`}`}>
-              <Reveal delay={index * 0.08} className="h-full">
-                <Card interactive className="group relative flex h-full min-h-[370px] flex-col overflow-hidden border border-line bg-surface p-7 transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-[0_25px_70px_-40px_rgba(0,230,230,0.25)]">
-                  <div className="pointer-events-none absolute inset-0 bg-gridlines-sm opacity-30" aria-hidden="true" />
-                  <span className="relative font-mono text-xs tracking-[0.2em] text-accent">0{index + 1} / 07</span>
-                  <h3 className="relative mb-4 mt-14 text-[clamp(1.45rem,2vw,2rem)] font-semibold leading-tight tracking-tight text-ink">{service.name}</h3>
-                  <p className="relative mb-8 flex-1 text-sm leading-7 text-ink-dim">
-                    {service.description}
-                  </p>
-                  <a href={`/services/${service.slug}/`} className="relative inline-flex min-h-11 items-center justify-between border-t border-line pt-3 text-sm font-medium text-ink transition-colors hover:text-accent focus-visible:text-accent">
-                    Explore service <span className="text-accent transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" aria-hidden="true">↗</span>
-                  </a>
-                </Card>
-              </Reveal>
-            </li>
-          ))}
-            </ul>
-            <div className="flex items-center gap-4 font-mono text-xs uppercase tracking-widest text-ink-dim"><span>{String(active + 1).padStart(2, "0")} / {String(servicePages.length).padStart(2, "0")}</span><div className="h-0.5 flex-1 bg-line"><div className="h-full bg-accent transition-[width] duration-150" style={{ width: `${((active + 1) / servicePages.length) * 100}%` }} /></div><span className="hidden text-accent sm:inline">Scroll down to explore ↓</span></div>
-          </div>
+function Illustration({ slug, image, expanded = false }) {
+  if (image) return <Image src={`/samples/${image}`} alt="" fill sizes={expanded ? "95vw" : "(min-width: 900px) 560px, 92vw"} className={expanded ? "object-contain" : "object-cover object-top"} />;
+  const stock = slug === "product-management-software";
+  const rows = stock ? ["Oak chair · Natural", "Desk lamp · Black", "Linen sofa · Sand"] : ["Page speed", "Internal links", "Search indexing"];
+  return (
+    <div aria-hidden="true" className="grid h-full content-center gap-4 bg-panel px-7 text-sm">
+      <div className="font-mono text-xs uppercase tracking-widest text-accent">{stock ? "Stock overview" : "Website audit"} / Example</div>
+      {rows.map((label, i) => (
+        <div key={label} className="flex items-center justify-between border-b border-line pb-2">
+          {label}<span className="text-accent">{stock ? ["18 units", "4 units", "12 units"][i] : ["Review images", "Check redirects", "Check sitemap"][i]}</span>
         </div>
+      ))}
+    </div>
+  );
+}
+
+export function Services() {
+  const [selected, select] = useState(goals[0][0]);
+  const dialog = useRef(null);
+  const current = goals.find(([slug]) => slug === selected);
+  return (
+    <section id="services" className="scroll-mt-20 border-y border-line py-14 lg:py-20">
+      <Container>
+        <p className="mb-3 font-mono text-xs uppercase tracking-[.18em] text-accent">01 / Services</p>
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-3xl font-semibold tracking-tight sm:text-5xl">What do you want to <em className="font-serif font-normal text-accent">achieve?</em></h2>
+          <Link href="/services/" className="text-sm text-ink-dim hover:text-accent">View all services ↗</Link>
+        </div>
+        <div className="grid items-start lg:grid-cols-[.85fr_1.15fr] lg:gap-x-12">
+          {goals.map(([slug, goal, image, summary]) => {
+            const service = servicePages.find(item => item.slug === slug);
+            const active = selected === slug;
+            return (
+              <div key={slug} className="contents">
+                <button type="button" onClick={() => select(slug)} aria-expanded={active} aria-controls={`detail-${slug}`}
+                  className="group flex min-h-16 cursor-pointer items-center gap-3 border-b border-line px-2 text-left text-sm font-medium text-ink-dim transition-colors hover:text-ink aria-expanded:rounded-lg aria-expanded:border-transparent aria-expanded:bg-accent/10 aria-expanded:text-accent sm:text-base lg:col-start-1">
+                  <Thumbnail slug={slug} image={image} />
+                  {goal}
+                  <span aria-hidden="true" className="ml-auto motion-safe:transition-transform motion-safe:group-hover:translate-x-1">{active ? "→" : "+"}</span>
+                </button>
+                <article id={`detail-${slug}`} hidden={!active} className="my-3 self-stretch overflow-hidden rounded-2xl border border-line bg-surface motion-safe:animate-[modelEntry_350ms_ease-out] lg:col-start-2 lg:row-start-1 lg:row-end-10 lg:my-0">
+                  {active && (slug === "3d-configurators" ? <PergolaViews /> : (
+                    <button type="button" onClick={() => dialog.current.showModal()} aria-label={`Enlarge ${service.name} example`} className="group relative block h-52 w-full cursor-zoom-in overflow-hidden sm:h-72">
+                      <Illustration slug={slug} image={image} />
+                      <span className="absolute bottom-3 right-3 rounded-full bg-black/85 px-4 py-2 text-xs font-medium text-white transition-colors group-hover:text-accent">View example ↗</span>
+                    </button>
+                  ))}
+                  <div className="p-5 sm:p-7">
+                    <h3 className="text-2xl font-semibold leading-tight tracking-tight text-ink">{service.name}</h3>
+                    <p className="mt-3 text-sm leading-6 text-ink-dim sm:text-base">{summary}</p>
+                    <div className="mt-6 flex flex-wrap items-center gap-5 text-sm">
+                      <Link className="rounded-full bg-accent px-5 py-3 font-semibold text-canvas" href={`/services/${slug}/`}>Explore service ↗</Link>
+                      <Link className="text-ink hover:text-accent" href={`/?service=${encodeURIComponent(service.name)}#contact`}>Discuss a project →</Link>
+                      {slug === "3d-configurators" && <a className="text-accent" href="https://pergola.gridandlogic.com/" target="_blank" rel="noopener noreferrer">Try live ↗</a>}
+                    </div>
+                  </div>
+                </article>
+              </div>
+            );
+          })}
+        </div>
+        <dialog ref={dialog} aria-label="Service example" className="fixed inset-0 m-auto w-[94vw] max-w-5xl rounded-2xl border border-line bg-surface text-ink backdrop:bg-black/85">
+          <div className="flex items-center justify-between gap-4 px-5 py-3">
+            <h3 className="font-semibold">{servicePages.find(item => item.slug === selected).name} · Example</h3>
+            <button type="button" onClick={() => dialog.current.close()} className="cursor-pointer rounded-full border border-line px-4 py-2 text-sm hover:border-accent">Close ×</button>
+          </div>
+          <div className="relative h-[min(72svh,64vw)] min-h-56">
+            <Illustration slug={selected} image={current[2]} expanded />
+          </div>
+        </dialog>
       </Container>
     </section>
   );

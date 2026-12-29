@@ -1,3 +1,4 @@
+import ServiceExample from "@/app/components/ServiceExample";
 import { serviceDetails } from "@/app/data/service-details";
 import { CustomConfiguratorPage } from "@/app/components/CustomConfiguratorPage";
 import { customDescription, customTitle } from "@/app/data/configurator-offers";
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }) {
                 : slug === "seo-performance"
                   ? "Technical SEO & Website Performance in Pakistan"
                   : `${s.name} in Pakistan`,
-    description: `${s.description} Grid & Logic is a remote digital agency operating from Karachi, Pakistan, and working with clients worldwide.`,
+    description: s.slug.endsWith("-software") ? s.description : `${s.description} Grid & Logic is a remote digital agency operating from Karachi, Pakistan, and working with clients worldwide.`,
     alternates: { canonical: `/services/${s.slug}/` },
     openGraph: {
       title: s.name + " | Grid & Logic",
@@ -78,29 +79,32 @@ export default async function Service({ params }) {
         </div>
       </section>
       <section className="section wrap content-grid">
-        <div>
-          <div className="eyebrow">The approach</div>
-          <h2>{s.name}, built around your business.</h2>
-          <p>{s.paragraph}</p>
-          <p>
-            We begin with a conversation about your goals and agree a clear
-            scope before work starts. Every engagement is tailored to the
-            business and its audience.
-          </p>
+        <div className="space-y-7">
+          <div>
+            <div className="eyebrow">The approach</div>
+            <h2>{s.name}, built around your business.</h2>
+            <p>{s.paragraph}</p>
+            <p>
+              We begin with a conversation about your goals and agree a clear
+              scope before work starts. Every engagement is tailored to the
+              business and its audience.
+            </p>
+          </div>
+          <div>
+            <div className="eyebrow">What we can help with</div>
+            <h2>A clear scope. A useful result.</h2>
+            <ul>
+              {s.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <p>
+              Exact deliverables, integrations, timelines, and ongoing support are
+              agreed in your project proposal.
+            </p>
+          </div>
         </div>
-        <div>
-          <div className="eyebrow">What we can help with</div>
-          <h2>A clear scope. A useful result.</h2>
-          <ul>
-            {s.items.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-          <p>
-            Exact deliverables, integrations, timelines, and ongoing support are
-            agreed in your project proposal.
-          </p>
-        </div>
+        <ServiceExample slug={slug} />
       </section>
       <section className="section wrap service-detail-grid">
         {serviceDetails[slug]?.map(([heading, copy]) => (<article className="reveal" key={heading}><h2>{heading}</h2><p>{copy}</p></article>))}

@@ -52,6 +52,24 @@ export const servicePages = [
     ],
   },
   {
+    slug: "product-management-software",
+    name: "Product management software",
+    heading: "Keep your catalogue and stock in sync.",
+    description: "We build custom software for teams that manage product details, prices, variants and inventory.",
+    tags: "Product catalogues · Stock tracking · Pricing",
+    paragraph: "A single product can have several sizes, finishes and prices. We design a workspace where your team can find a product by SKU, edit its variants and see which items need restocking.",
+    items: ["Product and variant records", "Stock movements and low stock alerts", "Price lists and bulk updates", "Spreadsheet imports and exports", "Staff permissions and change history"],
+  },
+  {
+    slug: "school-management-software",
+    name: "School management software",
+    heading: "Connect the classroom and the school office.",
+    description: "We build school software for admissions, student records, attendance, fees and report cards.",
+    tags: "Admissions · Attendance · Fees · Results",
+    paragraph: "From enrolment to term reports, we design the system around your school calendar. Teachers can mark attendance by class while office staff manage enrolments and fee records.",
+    items: ["Admissions and class lists", "Daily attendance registers", "Fee schedules and receipts", "Exam results and report cards", "Separate access for teachers and administrators"],
+  },
+  {
     slug: "digital-marketing",
     name: "Social media management & digital marketing",
     heading: "Give your brand something to say.",
@@ -113,7 +131,7 @@ export const faqs = [
   ],
   [
     "What services does Grid & Logic offer?",
-    "Our services include web development, ecommerce development, real-time 3D product configurators, branding and design, social media management, catalogue design, campaign creative, and technical SEO and website performance work.",
+    "Our services include product management software, school management software, web development, ecommerce development, real-time 3D product configurators, branding and design, social media management, catalogue design, campaign creative, and technical SEO and website performance work.",
   ],
   [
     "Can you build our website and help with our brand?",
