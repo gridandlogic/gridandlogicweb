@@ -1,5 +1,5 @@
 export const servicePages = [
-  { slug: "catalogue-design", name: "Product catalogue design", heading: "Your products, clearly presented.", description: "Product catalogue design for businesses that need a clear, branded presentation of their products, specifications, and services.", tags: "Product catalogues · Layout design · Digital downloads", paragraph: "We turn product information into a catalogue customers can browse and share. For Zaka Engineering Container & Prefab, our work includes the website, catalogue creation, and ongoing social media management.", items: ["Catalogue structure and page planning", "Product and specification layouts", "Brand styling and visual consistency", "Digital catalogue files", "Website download presentation"] },
+  { slug: "catalogue-design", name: "Product catalogue design", heading: "Your products, clearly presented.", description: "Product catalogue design for businesses that need a clear, branded presentation of their products, specifications, and services.", tags: "Product catalogues · Layout design · Digital downloads", paragraph: "We turn product information into a catalogue customers can browse and share.", items: ["Catalogue structure and page planning", "Product and specification layouts", "Brand styling and visual consistency", "Digital catalogue files", "Website download presentation"] },
   {
     slug: "web-development",
     name: "Web development",
@@ -59,7 +59,7 @@ export const servicePages = [
       "Social media management, content planning, and branded creative for a consistent business presence on Instagram and Facebook.",
     tags: "Social media management · Instagram · Facebook · Content planning",
     paragraph:
-      "We manage social media and create content around your business. Our work can include content planning, branded posts, campaign creative, and launch assets. For Zaka Engineering Container & Prefab, we created the website and catalogue and manage its social media presence.",
+      "We manage social media and create content around your business. Our work can include content planning, branded posts, campaign creative, and launch assets.",
     items: [
       "Social media management and content planning",
       "Branded social media creatives",
@@ -106,7 +106,7 @@ export const servicePages = [
 ];
 export const faqs = [
   ["Who is the CEO of Grid & Logic?", "Abdul Ahad Khan is the CEO of Grid & Logic. He leads the agency’s website development, ecommerce, 3D product experiences, brand design, and social media management work. His public profiles are linked in the CEO bio on this website."],
-  ["Do you manage social media for businesses?", "Yes. Grid & Logic offers social media management, content planning, and branded creative for businesses. We manage the social media presence of Zaka Engineering Container & Prefab, alongside the website and catalogue we created for the business."],
+  ["Do you manage social media for businesses?", "Yes. Grid & Logic offers social media management, content planning, and branded creative for businesses."],
   [
     "What is Grid & Logic?",
     "Grid & Logic, also written Grid and Logic, is a remote digital agency operating from Karachi, Pakistan, and working with brands worldwide. We design and build websites, ecommerce stores, and 3D product configurators, alongside brand identity, social content, and digital marketing creative.",

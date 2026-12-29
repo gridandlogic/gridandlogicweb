@@ -57,7 +57,7 @@ export function AgencyFooter() {
             </div>
             <nav aria-label="Footer navigation">
               <Link href="/">Home</Link>
-              <Link href="/work/">Our work</Link>
+              <Link href="/#configurator-preview">3D demos</Link>
               <Link href="/about/">About the studio</Link>
               <Link href="/#samples">Samples</Link>
               <Link href="/services/">Services</Link>

@@ -20,7 +20,7 @@ export const site = {
 
 export const nav = [
   { label: "Services", href: "/#services" },
-  { label: "Our work", href: "/#website-clients" },
+  { label: "3D demos", href: "/#configurator-preview" },
   { label: "Samples", href: "/#samples" },
   { label: "The studio", href: "/#studio" },
   { label: "CEO", href: "/#ceo" },
@@ -85,14 +85,6 @@ export const projects = [
     href: "https://abdulahad2468.github.io/sofa-configrator/",
     year: "2026",
     featured: true,
-  },
-  {
-    title: "Pixel Nest Agency",
-    category: "Agency website",
-    result: "Full brand site with motion-led storytelling",
-    image: "/images/pixelnest.png",
-    href: "https://pixelnestagy.vercel.app",
-    year: "2026",
   },
   {
     title: "Clothing Store",

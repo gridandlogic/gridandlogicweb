@@ -51,7 +51,7 @@ export function ConfiguratorLinks({ custom = false }) {
         {custom ? "Compare configurator packages" : "Explore custom 3D development"} ↗
       </Link>
       <Link href="/services/">All services ↗</Link>
-      <Link href="/work/">Selected work ↗</Link>
+      <Link href="/#configurator-preview">3D demos ↗</Link>
     </nav>
   );
 }

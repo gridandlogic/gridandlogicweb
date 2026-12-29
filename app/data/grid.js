@@ -71,17 +71,6 @@ export const gridNodes = [
     size: 1.2,
   },
   {
-    id: "xach-media",
-    type: NODE_TYPES.PROJECT,
-    position: { x: 10, y: 0.5, z: -10 },
-    label: "Xach Media",
-    detail: "Motion-led brand site",
-    year: "2026",
-    url: "https://xachmedia.com/",
-    pulsePhase: 1.2,
-    size: 1.1,
-  },
-  {
     id: "clothing-store",
     type: NODE_TYPES.PROJECT,
     position: { x: -8, y: 0.5, z: 12 },
@@ -273,9 +262,6 @@ export const gridConnections = [
   { from: "motion-design", to: "sofa-configurator", type: "enables", strength: 0.7 },
   { from: "perf-audits", to: "sofa-configurator", type: "enables", strength: 0.6 },
 
-  { from: "3d-web", to: "xach-media", type: "enables", strength: 0.8 },
-  { from: "motion-design", to: "xach-media", type: "enables", strength: 1.0 },
-  { from: "brand-systems", to: "xach-media", type: "enables", strength: 0.9 },
 
   { from: "headless-ecom", to: "clothing-store", type: "enables", strength: 1.0 },
   { from: "nextjs-eng", to: "clothing-store", type: "enables", strength: 0.9 },

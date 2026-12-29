@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { servicePages } from "@/app/data/agency";
 import { StructuredData } from "@/app/components/StructuredData";
-import { serviceAnswers, projects } from "@/app/data/search-content";
+import { serviceAnswers } from "@/app/data/search-content";
 export function generateStaticParams() {
   return servicePages.map((s) => ({ slug: s.slug }));
 }
@@ -122,25 +122,6 @@ export default async function Service({ params }) {
           </div>
         </div>
       </section>
-      {projects.some((p) => p.services.includes(slug)) && (
-        <section className="section wrap">
-          <h2>Related project work</h2>
-          <div className="service-links">
-            {projects
-              .filter((p) => p.services.includes(slug))
-              .map((p) => (
-                <a
-                  className="service-link"
-                  key={p.slug}
-                  href={`/work/${p.slug}/`}
-                >
-                  <h3>{p.name} ↗</h3>
-                  <p>{p.description}</p>
-                </a>
-              ))}
-          </div>
-        </section>
-      )}
       <section className="section faq">
         <div className="wrap">
           <div className="section-head">

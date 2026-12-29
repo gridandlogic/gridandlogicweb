@@ -55,7 +55,7 @@ export default function AbdulAhadKhanProfile() {
           <nav className="profile-links" aria-label="Explore Grid and Logic">
             <Link href="/services/web-development/">Custom website development ↗</Link>
             <Link href="/services/3d-configurators/">3D product experiences ↗</Link>
-            <Link href="/work/">Selected client work ↗</Link>
+            <Link href="/#configurator-preview">Interactive 3D demos ↗</Link>
           </nav>
           <h3 className="mt-8">Public profiles</h3>
           <nav className="profile-links" aria-label="Abdul Ahad Khan public profiles">

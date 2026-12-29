@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { StructuredData } from "@/app/components/StructuredData";
 
 export const metadata = {
@@ -32,7 +31,7 @@ export default function KarachiPage() {
     <section className="section wrap" aria-labelledby="karachi-services"><div className="content-grid"><div><div className="eyebrow">What we build</div><h2 id="karachi-services">A focused team for digital products.</h2></div><p>Whether you are launching in Karachi or serving customers internationally, the work starts with your offer, your audience, and what the website needs to help them do.</p></div>
       <div className="service-list" style={{ marginTop: 40 }}>{offerings.map((offering, index) => <Link className="service-row" href={offering.href} key={offering.href}><span className="num">0{index + 1}</span><div><h3>{offering.name}</h3></div><p>{offering.description}</p><span className="circle" aria-hidden="true">↗</span></Link>)}</div>
     </section>
-    <section className="section wrap" aria-labelledby="karachi-work"><div className="content-grid"><div><div className="eyebrow">Selected work</div><h2 id="karachi-work">Built for a real business.</h2><p>For Zaka Engineering Containers &amp; Prefab, our work includes its website and catalogue. The site presents container spaces, services, and design collections in one place.</p><Link className="text-link" href="/work/zaka-engineering/">Explore the Zaka Engineering project ↗</Link></div><Link href="/work/zaka-engineering/" className="project"><Image src="/assets/zaka.webp" alt="Zaka Engineering website preview" width={1440} height={1000} sizes="(max-width: 760px) 90vw, 45vw" className="case-image" /></Link></div></section>
+    <section className="section wrap content-grid"><div><div className="eyebrow">Interactive samples</div><h2>When does a product need 3D?</h2></div><div><p>Photos can show a finished sofa. A configurator lets shoppers compare fabrics on the same design. For larger builds, buyers can explore a pergola from different angles or check a container floor plan before requesting a quote.</p><Link className="text-link" href="/#configurator-preview">Try the three configurators ↗</Link></div></section>
     <section className="section wrap" aria-labelledby="karachi-questions"><div className="content-grid"><div><div className="eyebrow">Common questions</div><h2 id="karachi-questions">Working with Grid &amp; Logic</h2></div><div><h3>Do you only work with businesses in Karachi?</h3><p>No. We operate from Karachi and work remotely with businesses across Pakistan and internationally.</p><h3>What should I send for a website estimate?</h3><p>Tell us about your business, the pages or products you need, your target customers, and any existing website. We can then discuss scope, timing, and the next step.</p><Link className="text-link" href="/about/">Learn about the studio ↗</Link></div></div></section>
   </main>;
 }

@@ -2,10 +2,8 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { projects } from "@/app/data/search-content";
 import { configurators } from "@/app/data/configurators";
 const work = [
-  ...projects.map(p => ({title:p.name, detail:`/work/${p.slug}/`, category:"web", type:p.category, image:p.image, description:p.description, href:p.external, label:"View website"})),
   {
     title: "Container Studio",
     category: "3d",

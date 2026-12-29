@@ -1,3 +1,4 @@
+import Showcase from "../sections/Showcase";
 import Image from "next/image";
 import Link from "next/link";
 import { configurators } from "@/app/data/configurators";
@@ -69,6 +70,7 @@ export default function ConfiguratorsPage() {
           <li><strong>Approve a working example.</strong> Review a representative configuration and its checkout or enquiry flow before going live.</li>
         </ol>
       </section>
+      <Showcase />
       <section className="section wrap offer-copy" id="demos">
         <h2>Where can you see the configurator in action?</h2>
         <p><strong>Open our Lighting Studio to browse a modular lighting catalogue and try configurable fixtures.</strong> The other samples show storefront design across different product categories.</p>

@@ -55,8 +55,8 @@ export default function About() {
             We work remotely with businesses worldwide. Scope, milestones,
             responsibilities, and handover are agreed before the work begins.
           </p>
-          <Link className="text-link" href="/work/">
-            Explore our selected projects ↗
+          <Link className="text-link" href="/#configurator-preview">
+            Interactive 3D demos ↗
           </Link>
         </div>
         <div>
@@ -93,8 +93,8 @@ export default function About() {
               and development, ecommerce, and 3D product configurators—the work
               and services presented on this site.
             </p>
-            <Link className="text-link" href="/work/">
-              See the projects behind our work ↗
+            <Link className="text-link" href="/#configurator-preview">
+              Interactive 3D demos ↗
             </Link>
           </div>
         </div>

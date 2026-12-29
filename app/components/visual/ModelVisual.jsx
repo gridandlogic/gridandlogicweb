@@ -7,9 +7,9 @@ const SceneModel = dynamic(() => import("./SceneModel"), { ssr: false });
 const PcModel = dynamic(() => import("./HeroObject"), { ssr: false });
 
 const labels = {
-  bike: "Animated 3D electric motorcycle concept for EV Tech",
-  house: "Animated 3D container house concept for Zaka Engineering",
-  pc: "Interactive 3D custom PC for Custom Rigs UAE",
+  bike: "Animated 3D electric motorcycle concept",
+  house: "Animated 3D container house concept",
+  pc: "Interactive 3D custom PC",
 };
 
 export function ModelVisual({ kind }) {

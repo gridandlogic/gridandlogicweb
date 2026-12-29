@@ -439,3 +439,8 @@ body {
   .sample-marquee-track { animation: none; }
   .sample-marquee { overflow-x: auto; }
 }
+
+@keyframes modelEntry {
+  from { opacity: .35; transform: translateZ(-100px) rotateY(-9deg); }
+  to { opacity: 1; transform: translateZ(0) rotateY(0); }
+}

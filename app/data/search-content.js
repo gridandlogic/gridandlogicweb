@@ -1,7 +1,7 @@
 // Editorial content based on the agency's stated services and project scope.
 // Keep prices, dates, client quotes and measured results out until substantiated.
 export const serviceAnswers = {
-  "catalogue-design": [["What do you need to create a product catalogue?", "Share your product list, specifications, approved descriptions, logo, and product images. We agree the page count, file formats, and revision process before designing the catalogue."], ["Can you add the catalogue to our website?", "Yes. A website download page can be included in the scope so customers can access your published catalogue. Zaka Engineering’s design catalogues are available on its downloads page."]],
+  "catalogue-design": [["What do you need to create a product catalogue?", "Share your product list, specifications, approved descriptions, logo, and product images. We agree the page count, file formats, and revision process before designing the catalogue."], ["Can you add the catalogue to our website?", "Yes. A website download page can be included in the scope so customers can access your published catalogue."]],
   "web-development": [
     [
       "What does a business website project include?",
@@ -47,7 +47,7 @@ export const serviceAnswers = {
   "digital-marketing": [
     [
       "What digital marketing work does Grid & Logic offer?",
-      "We offer social media management, content planning, branded creatives, campaign messaging, and launch assets. We manage Zaka Engineering Container & Prefab’s social media alongside the website and catalogue we created. Channels, approvals, and publishing responsibilities are agreed before work starts.",
+      "We offer social media management, content planning, branded creatives, campaign messaging, and launch assets. Channels, approvals, and publishing responsibilities are agreed before work starts.",
     ],
     [
       "Can you create content that matches our brand?",
@@ -81,81 +81,3 @@ export const serviceAnswers = {
     ],
   ],
 };
-
-export const projects = [
-  {
-    "slug": "xach-media",
-    "name": "Xach Media",
-    "category": "Creative agency website",
-    "description": "A website for Xach Media, a digital marketing and creative agency, presenting its services, studio concepts, and project enquiries.",
-    "image": "xach-media.webp",
-    "external": "https://xachmedia.com/",
-    "intro": "Xach Media brings social media, reels, creative direction, and brand presence into one agency offering. The website gives visitors a place to explore that offering and start a project conversation.",
-    "scope": [
-      "Agency website design and development",
-      "Service presentation and enquiry journey"
-    ],
-    "sections": [
-      [
-        "A clear introduction",
-        "The homepage introduces Xach Media’s creative direction and connects visitors to its services and studio concepts."
-      ],
-      [
-        "From exploration to enquiry",
-        "The website brings service information and project enquiries together so prospective clients can understand the agency before getting in touch."
-      ]
-    ],
-    "services": [
-      "web-development",
-      "branding"
-    ]
-  },
-  {
-    "slug": "zaka-engineering",
-    "name": "Zaka Engineering Container & Prefab",
-    "category": "Website, catalogue & social media management",
-    "description": "Grid & Logic created the Zaka Engineering Container & Prefab website and catalogue and manages its social media presence.",
-    "image": "zaka.webp",
-    "external": "https://zakaengineeringcontainers.com/",
-    "intro": "Our work for Zaka Engineering Container & Prefab connects its website, product catalogue, and ongoing social media management. Customers can explore the business online, browse its design catalogues, and follow its social channels.",
-    "scope": [
-      "Business website design and development",
-      "Product catalogue design and presentation",
-      "Ongoing social media management"
-    ],
-    "sections": [
-      [
-        "A website for the business",
-        "We created the website to present Zaka Engineering Container & Prefab online and give prospective customers a place to explore its container and prefab offering."
-      ],
-      [
-        "A catalogue customers can explore",
-        "We created the catalogue to present product and design information. The published catalogues are available through Zaka’s website downloads page."
-      ],
-      [
-        "An ongoing social presence",
-        "We manage Zaka’s social media alongside the website and catalogue work, connecting its digital presentation across Instagram and Facebook."
-      ]
-    ],
-    "links": [
-      [
-        "Browse design catalogues",
-        "https://www.zakaengineeringcontainers.com/downloads"
-      ],
-      [
-        "Instagram",
-        "https://www.instagram.com/zakengineeringcontainersprefab/"
-      ],
-      [
-        "Facebook",
-        "https://www.facebook.com/share/1NKJbN8jz3/"
-      ]
-    ],
-    "services": [
-      "web-development",
-      "branding",
-      "catalogue-design",
-      "digital-marketing"
-    ]
-  }
-];

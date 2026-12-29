@@ -13,7 +13,7 @@ export const serviceDetails = {
   ],
   "digital-marketing": [
     ["Instagram and Facebook social media management", "We plan a business’s social presence around its audience, offering, and brand identity. Management can include a content calendar, branded post designs, captions, and a publishing workflow, with responsibilities agreed in advance."],
-    ["A connected website, catalogue, and social presence", "For Zaka Engineering Container & Prefab, we created the website and catalogue and manage social media. This connected scope gives customers several ways to discover the business and explore its products."],
+    ["A connected website, catalogue, and social presence", "A single product launch can use the same photography and specifications across posts, downloads and product pages. This connected scope gives customers several ways to discover the business and explore its products."],
   ],
   branding: [
     ["Brand identity across digital channels", "A consistent identity connects your logo, colour palette, typography, website, and social media templates. We define the assets and guidelines around the places your brand needs to appear."],
@@ -21,7 +21,7 @@ export const serviceDetails = {
   ],
   "catalogue-design": [
     ["Product information in a useful layout", "We organise your product range, descriptions, specifications, and images into a clear page structure. A catalogue gives customers a reference they can browse while considering an enquiry."],
-    ["Published on your website", "We can scope a dedicated downloads page alongside the catalogue design. Zaka Engineering’s published design catalogues demonstrate how website and catalogue work can support the same customer journey."],
+    ["Published on your website", "We can scope a dedicated downloads page alongside the catalogue design."],
   ],
   "seo-performance": [
     ["Technical SEO and crawl access", "We review response codes, redirects, robots directives, canonical URLs, sitemap coverage, and internal navigation. These help search engines discover and understand the pages intended for indexing."],

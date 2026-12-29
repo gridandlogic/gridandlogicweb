@@ -6,7 +6,6 @@ export function StructuredData({
   service = null,
   answers = null,
   page = null,
-  project = null,
 }) {
   const org = {
     "@type": "Organization",
@@ -131,17 +130,6 @@ export function StructuredData({
       ],
     });
   }
-  if (project)
-    graph.push({
-      "@type": "CreativeWork",
-      "@id": siteUrl + `/work/${project.slug}/#project`,
-      name: `${project.name} — ${project.category}`,
-      description: project.description,
-      url: siteUrl + `/work/${project.slug}/`,
-      image: siteUrl + `/assets/${project.image}`,
-      creator: { "@id": org["@id"] },
-      mainEntityOfPage: { "@id": siteUrl + `/work/${project.slug}/#webpage` },
-    });
   return (
     <script
       type="application/ld+json"

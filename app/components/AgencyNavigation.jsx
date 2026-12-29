@@ -25,7 +25,7 @@ export function AgencyHeader() {
         <div className={`navlinks ${open ? "open" : ""}`} id="navigation">
           {[
             ["Services", "/#services"],
-            ["Our work", "/#work"],
+            ["Interactive 3D demos", "/#configurator-preview"],
             ["Samples", "/#samples"],
             ["The studio", "/#about"],
           ].map(([label, href]) => (

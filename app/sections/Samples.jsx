@@ -82,7 +82,7 @@ export function Samples() {
         <p className="font-mono text-xs uppercase tracking-[0.18em] text-accent">02 / Explore the possibilities</p>
         <div className="mb-10 mt-5 flex flex-wrap items-end justify-between gap-6">
           <div><h2 className="font-serif text-[clamp(2.7rem,5vw,5rem)] leading-none tracking-tight text-ink">Your industry.<br /><em className="font-normal text-accent">A fresh perspective.</em></h2><p className="mt-5 max-w-2xl text-ink-dim">Explore live website samples and product experiences from Grid &amp; Logic.</p></div>
-          <a href="#website-clients" className="text-sm text-accent hover:underline">Explore client projects ↗</a>
+          <a href="#configurator-preview" className="text-sm text-accent hover:underline">Interactive 3D demos ↗</a>
         </div>
         <div className="[container-type:inline-size]"><div ref={track} onScroll={updateActive} className="relative flex snap-x snap-mandatory gap-5 overflow-x-auto pb-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="Website samples">
           {slides.map((sample, index) => <a key={`${sample.href}-${index}`} href={sample.href} target="_blank" rel="noopener noreferrer" aria-hidden={index < 2 || index >= samples.length + 2 ? "true" : undefined} tabIndex={index < 2 || index >= samples.length + 2 ? -1 : undefined} aria-label={`Open ${sample.name} sample in a new tab`} className="group relative block w-[84cqw] shrink-0 snap-center overflow-hidden rounded-[1.75rem] border border-line bg-surface transition-[border-color,transform] duration-500 hover:border-accent/60 focus-visible:border-accent sm:w-[72cqw] lg:w-[62cqw]">

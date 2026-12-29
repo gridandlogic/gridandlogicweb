@@ -10,7 +10,7 @@ const pages = [
   { label: "About the studio", href: "/about/" },
   { label: "Karachi web development", href: "/karachi/" },
   { label: "Abdul Ahad Khan, CEO", href: "/abdul-ahad-khan/" },
-  { label: "Selected work", href: "/work/" },
+  { label: "Interactive 3D demos", href: "/#configurator-preview" },
   { label: "3D configurator packages", href: "/configurators/" },
 ];
 
